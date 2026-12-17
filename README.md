@@ -1,8 +1,24 @@
 # Agentic Video Studio
 
-A data-driven video pipeline that turns a validated episode manifest into a publishable vertical video. The first show is **PokePulses** and the first episode is **Bulbasaur #001**.
+**Public alpha (v0.3.0-alpha).** A team of AI agents that turns a topic into a finished, narrated vertical short: research with sourced facts, angle and script, scene plan and visuals, voice and render. Critics check the facts, the story and the rendered frames before anything can be published.
 
-## Milestone 0.2
+Three shows run on it today. Each one is a show profile plus drafts, with no show-specific code:
+
+- **PokePulses**: Pokémon facts (an unofficial fan project, see [RIGHTS.md](RIGHTS.md)).
+- **Geographica**: places, borders and their stories, told with animated maps.
+- **Under the Hood**: how software and AI systems work, with diagrams that build as the narrator speaks.
+
+## What "alpha" means here
+
+- It works end to end, but expect rough edges in setup and docs.
+- Rendering and the free macOS draft voice need no keys. The writer agents, paid voices and YouTube upload need your own keys and channel sign-in.
+- The episodes in this repo are examples. Many are internal prototypes that aren't cleared for reuse or upload. Every upload must pass `npm run preflight:publish`.
+- AutoDex, a car show, is next on the roadmap and isn't in this release.
+- Feedback and issues are very welcome.
+
+To try it, start with [Test it locally](#test-it-locally).
+
+## Commands
 
 ```bash
 npm install
