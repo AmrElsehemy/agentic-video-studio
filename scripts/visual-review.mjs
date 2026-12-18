@@ -252,10 +252,22 @@ if (!reuse) {
       run(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['ci', '--no-audit', '--no-fund'], {cwd: worktree});
     }
     // The fine coastline tiles are generated, not committed (npm run coast:fine), so the base
-    // worktree has none. They're built from one pinned download, so the base can share them.
+    // worktree has none. Share the head's when both sides generate them the same way;
+    // otherwise build the base's own, so each side renders the tiles its code expects.
     const fineTiles = path.join(root, 'public', 'geo', 'fine');
     const baseFineTiles = path.join(worktree, 'public', 'geo', 'fine');
-    if (fs.existsSync(fineTiles) && !fs.existsSync(baseFineTiles)) fs.symlinkSync(fineTiles, baseFineTiles, 'dir');
+    const fineCoastInputs = ['scripts/fine-coast.mjs', 'scripts/lib/fine-coast.mjs', 'scripts/lib/shapefile.mjs', 'scripts/lib/geo-data.mjs'];
+    const sameFineCoast = fineCoastInputs.every((file) => {
+      const [head, baseFile] = [path.join(root, file), path.join(worktree, file)];
+      return fs.existsSync(head) && fs.existsSync(baseFile) && fs.readFileSync(head, 'utf8') === fs.readFileSync(baseFile, 'utf8');
+    });
+    if (fs.existsSync(fineTiles) && !fs.existsSync(baseFineTiles)) {
+      if (sameFineCoast) fs.symlinkSync(fineTiles, baseFineTiles, 'dir');
+      else if (fs.existsSync(path.join(worktree, 'scripts', 'fine-coast.mjs'))) {
+        console.log(`▶ the fine coastline generator differs from ${base}: building the base's tiles`);
+        run(process.execPath, [path.join(worktree, 'scripts', 'fine-coast.mjs')], {cwd: worktree});
+      }
+    }
     renderSide(worktree, 'base', ids.filter((id) => showOf(worktree, id)));
     renderSide(root, 'head', ids, {reuse: args.includes('--reuse-head')});
     if (!args.includes('--no-strips')) {
