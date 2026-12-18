@@ -251,6 +251,11 @@ if (!reuse) {
       console.log(`▶ package-lock.json differs from ${base}: installing the base's dependencies`);
       run(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['ci', '--no-audit', '--no-fund'], {cwd: worktree});
     }
+    // The fine coastline tiles are generated, not committed (npm run coast:fine), so the base
+    // worktree has none. They're built from one pinned download, so the base can share them.
+    const fineTiles = path.join(root, 'public', 'geo', 'fine');
+    const baseFineTiles = path.join(worktree, 'public', 'geo', 'fine');
+    if (fs.existsSync(fineTiles) && !fs.existsSync(baseFineTiles)) fs.symlinkSync(fineTiles, baseFineTiles, 'dir');
     renderSide(worktree, 'base', ids.filter((id) => showOf(worktree, id)));
     renderSide(root, 'head', ids, {reuse: args.includes('--reuse-head')});
     if (!args.includes('--no-strips')) {
