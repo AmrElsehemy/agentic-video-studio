@@ -98,9 +98,13 @@ const renderStrips = async (dir, side, ids) => {
   if (!withSeams.length) return;
   console.log(`▶ rendering scene-change strips at ${side === 'base' ? base : 'the working tree'}`);
   const serveUrl = await bundle({entryPoint: path.join(dir, 'src', 'index.ts'), rootDir: dir, publicDir: path.join(dir, 'public')});
-  const browser = await openBrowser('chrome', {browserExecutable: process.env.REMOTION_BROWSER_EXECUTABLE || null});
-  try {
-    for (const {id, manifest} of withSeams) {
+  // A fresh browser per episode: one Chrome kept open across a whole catalog of map episodes
+  // was closed under it part-way through CI ("Target closed"), which ended the review. A
+  // failed episode is reported like a failed frame render and the rest still run.
+  const failed = [];
+  for (const {id, manifest} of withSeams) {
+    const browser = await openBrowser('chrome', {browserExecutable: process.env.REMOTION_BROWSER_EXECUTABLE || null});
+    try {
       const inputProps = {manifest};
       const composition = await selectComposition({serveUrl, id: 'VerticalEpisode', inputProps, puppeteerInstance: browser});
       const target = path.join(outDir, side, id, 'strips');
@@ -111,10 +115,13 @@ const renderStrips = async (dir, side, ids) => {
           await renderStill({composition, serveUrl, inputProps, frame, output: path.join(target, `${String(index).padStart(2, '0')}_${offset}.png`), imageFormat: 'png', scale: .5, puppeteerInstance: browser, overwrite: true});
         }
       }
+    } catch (error) {
+      failed.push(`✗ ${id}: ${String(error?.message ?? error).split('\n')[0]}`);
+    } finally {
+      await browser.close({silent: true}).catch(() => {});
     }
-  } finally {
-    await browser.close({silent: true});
   }
+  if (failed.length) console.warn(`⚠ some ${side} strip renders failed:\n${failed.join('\n')}`);
 };
 
 /**
@@ -250,6 +257,23 @@ if (!reuse) {
     } else {
       console.log(`▶ package-lock.json differs from ${base}: installing the base's dependencies`);
       run(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['ci', '--no-audit', '--no-fund'], {cwd: worktree});
+    }
+    // The fine coastline tiles are generated, not committed (npm run coast:fine), so the base
+    // worktree has none. Share the head's when both sides generate them the same way;
+    // otherwise build the base's own, so each side renders the tiles its code expects.
+    const fineTiles = path.join(root, 'public', 'geo', 'fine');
+    const baseFineTiles = path.join(worktree, 'public', 'geo', 'fine');
+    const fineCoastInputs = ['scripts/fine-coast.mjs', 'scripts/lib/fine-coast.mjs', 'scripts/lib/shapefile.mjs', 'scripts/lib/geo-data.mjs'];
+    const sameFineCoast = fineCoastInputs.every((file) => {
+      const [head, baseFile] = [path.join(root, file), path.join(worktree, file)];
+      return fs.existsSync(head) && fs.existsSync(baseFile) && fs.readFileSync(head, 'utf8') === fs.readFileSync(baseFile, 'utf8');
+    });
+    if (fs.existsSync(fineTiles) && !fs.existsSync(baseFineTiles)) {
+      if (sameFineCoast) fs.symlinkSync(fineTiles, baseFineTiles, 'dir');
+      else if (fs.existsSync(path.join(worktree, 'scripts', 'fine-coast.mjs'))) {
+        console.log(`▶ the fine coastline generator differs from ${base}: building the base's tiles`);
+        run(process.execPath, [path.join(worktree, 'scripts', 'fine-coast.mjs')], {cwd: worktree});
+      }
     }
     renderSide(worktree, 'base', ids.filter((id) => showOf(worktree, id)));
     renderSide(root, 'head', ids, {reuse: args.includes('--reuse-head')});
