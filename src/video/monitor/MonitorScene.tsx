@@ -63,12 +63,13 @@ export const MonitorScene: React.FC<Props> = ({scene, manifest, sceneIndex, fram
       </div>
     </div>
 
+    {scene.role !== 'interaction' ? <Headline text={scene.headline} seconds={seconds} delay={hook ? durationInFrames / fps * .3 : .1} /> : null}
     {hook ? <Hook manifest={manifest} seconds={seconds} duration={durationInFrames / fps} trace={trace} font={font} /> : <Patient scene={scene} manifest={manifest} seconds={seconds} frame={frame} />}
     {vitals.weather === 'rain' ? <Rain t={t} seconds={seconds} /> : null}
 
     {vitals.readout ? <Readout readout={vitals.readout} seconds={seconds} duration={durationInFrames / fps} colour={vitals.trace === 'alarm' ? ALERT : vitals.weather === 'rain' ? COLD : trace} tone={tone} font={font} /> : null}
     {scene.role === 'interaction' ? <Question text={scene.headline} seconds={seconds} duration={durationInFrames / fps} trace={trace} /> : null}
-    {vitals.stamp ? <Stamp stamp={vitals.stamp} seconds={seconds - STAMP_AT * durationInFrames / fps} fps={fps} /> : null}
+    {vitals.stamp ? <Stamp stamp={vitals.stamp} seconds={seconds - STAMP_AT * durationInFrames / fps} /> : null}
 
     <Trace beats={beats} windows={windows} t={t} y={hook ? 1340 : 1570} amplitude={hook ? 250 : 115} colour={state === 'alarm' ? ALERT : trace} />
     {last && vitals.next ? <div style={{position: 'absolute', left: 0, right: 0, top: 1660, textAlign: 'center', fontFamily: font, fontSize: 34, color: WARN, opacity: interpolate(seconds, [durationInFrames / fps - 2.2, durationInFrames / fps - 1.8], [0, 1], clamp)}}>NEXT PATIENT: {vitals.next}</div> : null}
@@ -81,6 +82,12 @@ export const MonitorScene: React.FC<Props> = ({scene, manifest, sceneIndex, fram
     </div>
     <Scanlines />
   </div>;
+};
+
+/** The scene's headline under the header: what the scan found, in the show's display font. */
+const Headline: React.FC<{text: string; seconds: number; delay: number}> = ({text, seconds, delay}) => {
+  const enter = interpolate(seconds, [delay, delay + .3], [0, 1], clamp);
+  return <div style={{position: 'absolute', left: 58, right: 58, top: 175, fontFamily: displayFont, fontSize: text.length > 18 ? 84 : 104, lineHeight: .9, opacity: enter, transform: `translateY(${(1 - enter) * -20}px)`, zIndex: 25}}>{text}</div>;
 };
 
 const Grid: React.FC<{colour: string}> = ({colour}) => <svg width={W} height={H} style={{position: 'absolute', inset: 0, opacity: .16}}>
@@ -115,13 +122,12 @@ const Hook: React.FC<{manifest: VideoManifest; seconds: number; duration: number
   const silhouette = revealed ? 0 : interpolate(seconds, [flatUntil, flatUntil + .5], [0, .6], clamp);
   const colour = revealed ? 1 : 0;
   const claim = interpolate(seconds, [duration * .3, duration * .3 + .3], [0, 1], clamp);
-  const art = {position: 'absolute' as const, left: 160, top: 470, width: 760, height: 760, objectFit: 'contain' as const};
+  const art = {position: 'absolute' as const, left: 180, top: 440, width: 720, height: 720, objectFit: 'contain' as const};
   return <>
     <Img src={src} style={{...art, opacity: silhouette, filter: `url(#vitals-silhouette) drop-shadow(0 0 28px ${trace})`}} />
     <Img src={src} style={{...art, opacity: colour, filter: 'drop-shadow(0 34px 38px rgba(0,0,0,.5))'}} />
-    <div style={{position: 'absolute', left: 0, right: 0, top: 260, textAlign: 'center', opacity: claim}}>
-      <div style={{fontFamily: font, fontSize: 34, opacity: .65}}>CLAIMS TO BE:</div>
-      <div style={{fontFamily: displayFont, fontSize: 150, lineHeight: 1}}>{manifest.monitor!.claim}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 330, display: 'flex', justifyContent: 'center', opacity: claim}}>
+      <div style={{fontFamily: font, fontSize: 34, padding: '8px 22px', borderRadius: 12, border: `3px solid ${trace}`, color: trace}}>CLAIMS TO BE: {manifest.monitor!.claim}</div>
     </div>
   </>;
 };
@@ -131,8 +137,8 @@ const Patient: React.FC<{scene: VideoScene; manifest: VideoManifest; seconds: nu
   const src = manifest.subject.artworkUrl!;
   const enter = spring({frame, fps: 30, config: {damping: 16, stiffness: 140}});
   const shrink = scene.vitals?.weather === 'rain' ? interpolate(seconds, [scene.durationSeconds * .35, scene.durationSeconds * .35 + .5], [1, .82], clamp) : 1;
-  const size = 600 * shrink;
-  const style = {position: 'absolute' as const, left: (W - size) / 2, top: 330 + (600 - size) / 2 + Math.sin(frame / 14) * 8, width: size, height: size, objectFit: 'contain' as const, opacity: enter};
+  const size = 580 * shrink;
+  const style = {position: 'absolute' as const, left: (W - size) / 2, top: 380 + (580 - size) / 2 + Math.sin(frame / 14) * 8, width: size, height: size, objectFit: 'contain' as const, opacity: enter};
   if (scene.vitals?.weather === 'winter') return <>
     <Img src={src} style={{...style, filter: 'grayscale(1) brightness(.8) sepia(.3) hue-rotate(180deg) saturate(2.2)'}} />
     <Img src={src} style={{...style, filter: 'url(#vitals-green) drop-shadow(0 0 18px #6ee25c)'}} />
@@ -193,11 +199,12 @@ const Question: React.FC<{text: string; seconds: number; duration: number; trace
 };
 
 /** A rubber stamp landing across the artwork with a small overshoot. */
-const Stamp: React.FC<{stamp: {small: string; big: string}; seconds: number; fps: number}> = ({stamp, seconds, fps}) => {
+const Stamp: React.FC<{stamp: {small: string; big: string}; seconds: number}> = ({stamp, seconds}) => {
   if (seconds < 0) return null;
-  const land = spring({frame: seconds * fps, fps, config: {damping: 11, stiffness: 190}});
-  return <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', justifyContent: 'center', zIndex: 22, opacity: Math.min(1, seconds * 8)}}>
-    <div style={{transform: `rotate(-8deg) scale(${1.5 - .5 * land})`, padding: '14px 46px', borderRadius: 18, border: `10px solid ${ALERT}`, background: 'rgba(24,8,8,.85)', color: ALERT, textAlign: 'center'}}>
+  // Lands over about a third of a second with a small overshoot, so no single frame pops.
+  const land = interpolate(seconds, [0, .4], [0, 1], {...clamp, easing: (x) => 1 + 1.7 * (x - 1) ** 3 + .7 * (x - 1) ** 2});
+  return <div style={{position: 'absolute', left: 0, right: 0, top: 600, display: 'flex', justifyContent: 'center', zIndex: 22, opacity: interpolate(seconds, [0, .3], [0, 1], clamp)}}>
+    <div style={{transform: `rotate(-8deg) scale(${1.25 - .25 * land})`, padding: '14px 46px', borderRadius: 18, border: `10px solid ${ALERT}`, background: 'rgba(24,8,8,.85)', color: ALERT, textAlign: 'center'}}>
       <div style={{fontFamily: displayFont, fontSize: 46, letterSpacing: 6}}>{stamp.small}</div>
       <div style={{fontFamily: displayFont, fontSize: 112, lineHeight: .9}}>{stamp.big}</div>
     </div>
