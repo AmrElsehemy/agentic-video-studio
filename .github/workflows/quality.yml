@@ -155,11 +155,11 @@ jobs:
         with:
           name: frame-check
           path: |
-            out/*-frames/*.png
-            out/*-contact-sheet.png
-            out/*-cover.png
-            out/*-description.txt
-            out/*-video-review.json
+            out/*/*/*-frames/*.png
+            out/*/*/*-contact-sheet.png
+            out/*/*/*-cover.png
+            out/*/*/*-description.txt
+            out/*/*/*-video-review.json
             out/visual-review/index.html
           if-no-files-found: warn
 
@@ -194,8 +194,8 @@ jobs:
         with:
           name: render-check
           path: |
-            out/*-strip.png
-            out/*-render-check.json
+            out/*/*/*-strip.png
+            out/*/*/*-render-check.json
           if-no-files-found: warn
 
   # GeoMotion: render the map golden shots and compare them with test/golden/geo/.
@@ -294,11 +294,11 @@ jobs:
         with:
           name: render-${{ strategy.job-index }}
           path: |
-            out/*.mp4
-            out/*-contact-sheet.png
-            out/*-cover.png
-            out/*-description.txt
-            out/*-video-review.json
-            out/*-strip.png
-            out/*-render-check.json
+            out/*/*/*.mp4
+            out/*/*/*-contact-sheet.png
+            out/*/*/*-cover.png
+            out/*/*/*-description.txt
+            out/*/*/*-video-review.json
+            out/*/*/*-strip.png
+            out/*/*/*-render-check.json
           if-no-files-found: warn
