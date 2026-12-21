@@ -292,5 +292,7 @@ console.log(`✓ out/visual-review/index.html (${(fs.statSync(path.join(outDir, 
 const broken = episodes.filter((episode) => episode.strict && episode.status === 'changed');
 if (broken.length && !allowChange) {
   console.error(`✗ ${broken.map((episode) => episode.id).join(', ')} changed, but ${strictShows.join('/')} must stay pixel-identical. Review the page; if the change is intended, re-run with --allow-change.`);
+  // In CI, name each changed episode and frame as an annotation, so the pull request's checks show it.
+  if (process.env.GITHUB_ACTIONS) for (const episode of broken.slice(0, 9)) console.log(`::error title=visual review::${episode.id} changed: ${episode.frames.filter((f) => f.status !== 'identical').map((f) => f.label).join(', ')}`);
   process.exit(1);
 }
