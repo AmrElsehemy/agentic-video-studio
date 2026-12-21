@@ -63,12 +63,11 @@ export const MonitorScene: React.FC<Props> = ({scene, manifest, sceneIndex, fram
       </div>
     </div>
 
-    {scene.role !== 'interaction' ? <Headline text={scene.headline} seconds={seconds} delay={hook ? durationInFrames / fps * .3 : .1} /> : null}
+    <Headline text={scene.headline} seconds={seconds} delay={hook ? durationInFrames / fps * .3 : .1} />
     {hook ? <Hook manifest={manifest} seconds={seconds} duration={durationInFrames / fps} trace={trace} font={font} /> : <Patient scene={scene} manifest={manifest} seconds={seconds} frame={frame} />}
     {vitals.weather === 'rain' ? <Rain t={t} seconds={seconds} /> : null}
 
     {vitals.readout ? <Readout readout={vitals.readout} seconds={seconds} duration={durationInFrames / fps} colour={vitals.trace === 'alarm' ? ALERT : vitals.weather === 'rain' ? COLD : trace} tone={tone} font={font} /> : null}
-    {scene.role === 'interaction' ? <Question text={scene.headline} seconds={seconds} duration={durationInFrames / fps} trace={trace} /> : null}
     {vitals.stamp ? <Stamp stamp={vitals.stamp} seconds={seconds - STAMP_AT * durationInFrames / fps} /> : null}
 
     <Trace beats={beats} windows={windows} t={t} y={hook ? 1340 : 1570} amplitude={hook ? 250 : 115} colour={state === 'alarm' ? ALERT : trace} />
@@ -190,12 +189,6 @@ const Gauge: React.FC<{gauge: NonNullable<ReadoutData['gauge']>; seconds: number
     </div>
     <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 26, fontFamily: font, fontSize: 34}}><span>{gauge.left}</span><span>{gauge.right}</span></div>
   </div>;
-};
-
-/** The verdict's question card, over the bottom of the readout. */
-const Question: React.FC<{text: string; seconds: number; duration: number; trace: string}> = ({text, seconds, duration, trace}) => {
-  const enter = interpolate(seconds, [duration * .4, duration * .4 + .35], [0, 1], clamp);
-  return <div style={{position: 'absolute', left: 90, right: 90, top: 1240, minHeight: 160, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '10px 30px', borderRadius: 24, border: `4px solid ${trace}`, background: 'rgba(24,48,36,.96)', fontFamily: displayFont, fontSize: 70, lineHeight: .95, opacity: enter, transform: `scale(${.9 + .1 * enter})`, zIndex: 19}}>{text}</div>;
 };
 
 /** A rubber stamp landing across the artwork with a small overshoot. */

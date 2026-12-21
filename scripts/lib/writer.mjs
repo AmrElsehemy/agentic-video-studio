@@ -230,7 +230,7 @@ The episode is a patient file on a heart-rate monitor. Add these fields:
 - Beats: hook, then exactly three scans, each citing a DIFFERENT game's Pokédex entry or the type, then a twist that complicates the diagnosis, then the verdict.
 - The hook states the impossible claim in at most 6 words ("This tree has a pulse.").
 - Never repeat a fact across scenes. Readout lines are what the monitor reads, not the narration word for word.
-- The verdict's caption must differ from its headline, because the headline is drawn on the question card.
+- The verdict's headline is the either/or question; its caption says something else (e.g. "COMMENT YOUR DIAGNOSIS").
 - Only the subject's own artwork is ever drawn.`;
 
 export const buildWriterPrompt = ({research, directing, references = [], storyPattern, angle, showId = 'pokepulses'}) => {
