@@ -15,7 +15,7 @@ const labels = (manifest: ReturnType<typeof compileAs>) => scoreEpisode(manifest
 
 describe('counterpoint is archetype-specific', () => {
   it('is required by shapes that argue a position', () => {
-    assert.deepEqual(Object.keys(archetypes).filter(requiresCounterpoint).sort(), ['comparison', 'profile']);
+    assert.deepEqual(Object.keys(archetypes).filter(requiresCounterpoint).sort(), ['comparison', 'profile', 'vital-signs']);
   });
 
   it('is checked for profile and comparison episodes', () => {

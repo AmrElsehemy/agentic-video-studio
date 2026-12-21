@@ -34,3 +34,10 @@ One Pokémon per episode, one surprising idea about it, told in 24 to 45 seconds
 - Invent a move, stat, date or lore detail. Every number traces to the research.
 - Use the Pokédex number unless the story is about the number.
 - Imitate a known voice or character.
+
+## Vital Signs (Gen 2 pilot)
+Episodes with `storyPattern: "vital-signs"` are patient files on a heart-rate monitor (`monitor` on the draft, `vitals` on each scene).
+- The hook states one impossible claim in a few words ("This tree has a pulse."), over a flat line that beats into the silhouette.
+- Three scans, each from a different game's Pokédex entry (or the type), stamped with that game's name. No clue repeats another.
+- The twist trips the alarm and complicates the diagnosis; the verdict stamps the diagnosis and asks a real either/or.
+- The trace tells the story: a skipped beat when a clue lands, jagged under stress, the alarm only on the twist. No flashing.

@@ -15,7 +15,7 @@ The studio does not turn records into slides. It turns one arguable idea into a 
 
 Each story shape in `archetypes/<name>.json` defines its own beats, and with them its extra requirements:
 
-- **A counterpoint** (the claim survives a real objection) is required when the shape has a required `twist` beat: today **profile** and **comparison**, which argue a position. **Mechanic**, **transformation** and **mystery** build tension through escalation and reveals instead, so they don't need one.
+- **A counterpoint** (the claim survives a real objection) is required when the shape has a required `twist` beat: today **profile** and **comparison** (which argue a position) and **vital-signs** (where the diagnosis meets the twist that complicates it). **Mechanic**, **transformation** and **mystery** build tension through escalation and reveals instead, so they don't need one.
 - **How much escalation** is needed follows the beats: for example, mystery needs at least one clue and two reveals, while profile needs at least two pieces of evidence.
 - **The hook's time limit** is the hook beat's `maxSeconds` (4.8s for every shape today).
 

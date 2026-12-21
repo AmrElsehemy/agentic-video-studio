@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {planMapSoundEvents, planSoundEvents, sceneEnergy} from './sound-design.mjs';
 import {renderBed} from './score.mjs';
+import {planMonitorSoundEvents} from './vitals.mjs';
 
 const rate = 44100;
 
@@ -73,7 +74,9 @@ export const audioPlan = (manifest) => {
     sceneWindows.push({start: sceneCursor, end: sceneCursor + scene.durationSeconds, energy: sceneEnergy(scene)});
     sceneCursor += scene.durationSeconds;
   }
-  return {duration, sceneWindows, soundEvents: planSoundEvents(manifest.scenes), mapEvents: planMapSoundEvents(manifest.scenes)};
+  // A Vital Signs episode (manifest.monitor) beeps with its heart-rate monitor on top of the scene cues.
+  const monitorEvents = manifest.monitor ? planMonitorSoundEvents(manifest.scenes) : [];
+  return {duration, sceneWindows, soundEvents: planSoundEvents(manifest.scenes), mapEvents: [...planMapSoundEvents(manifest.scenes), ...monitorEvents]};
 };
 
 /**
@@ -140,6 +143,9 @@ export const writeAudioBed = ({root, episodeId, manifest, speech, log = console.
       const progress = delta / 0.5;
       return (hiss(progress * 4) * Math.sin(Math.PI * progress) ** 1.6 * 0.42 + Math.sin(2 * Math.PI * (160 + 120 * progress) * delta) * Math.sin(Math.PI * progress) * 0.12) * gain;
     }
+    // Monitor cues (Vital Signs): a short sine beep on each heartbeat, and a two-tone alarm.
+    if (event.cue === 'beep' && delta < 0.11) return Math.sin(2 * Math.PI * 1000 * delta) * Math.min(1, delta / 0.004) * Math.exp(-delta * 28) * 0.32;
+    if (event.cue === 'alarm' && delta < 0.24) return Math.sin(2 * Math.PI * (delta < 0.12 ? 1250 : 950) * delta) * Math.min(1, delta / 0.004) * Math.exp(-(delta % 0.12) * 18) * 0.34;
     if (event.cue === 'tick' && delta < 0.08) return Math.sin(2 * Math.PI * 2000 * delta) * Math.exp(-delta * 90) * 0.4 * gain;
     if (event.cue === 'travel' && delta < 0.14) return (Math.sin(2 * Math.PI * 1400 * delta) * 0.28 + Math.sin(2 * Math.PI * 2800 * delta) * 0.08) * Math.exp(-delta * 55) * gain;
     if (event.cue === 'rise' && delta < 0.8) {

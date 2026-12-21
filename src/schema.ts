@@ -4,6 +4,7 @@ import {archSpecSchema} from '../scripts/diagram-arch-schema.mjs';
 import {diagramSpecSchema} from '../scripts/diagram-schema.mjs';
 import {captionsSchema, fontsSchema, musicBedSchema, wordmarkSchema} from '../scripts/show-schema.mjs';
 import {relatedSchema, subjectSchema} from '../scripts/subject-schema.mjs';
+import {monitorSchema, vitalsSchema} from '../scripts/vitals-schema.mjs';
 import {idSchema, paletteSchema, pitchLine, rightsSchema, sceneText, sourcesSchema, TARGET_EMOTIONS, VOICE_PROVIDERS, voiceProblems, voiceSettings} from '../scripts/episode-fields.mjs';
 
 export const sceneSchema = z.object({
@@ -19,6 +20,8 @@ export const sceneSchema = z.object({
   primitive: primitiveSchema.optional(),
   // How this scene arrives (not on the first scene, and not across a continuing map): 'wipe' sweeps a coloured edge across, 'zoom' pushes in through a flash, 'flash' is a hard cut on a flash.
   transition: z.enum(['wipe', 'zoom', 'flash']).optional(),
+  // Vital Signs: the monitor's trace, readout, stamp and weather for this scene (#vital-signs).
+  vitals: vitalsSchema.optional(),
   // Word-synced captions (#86): added at render time from the narration track, never stored in the manifest.
   words: z.array(z.object({text: z.string(), start: z.number(), end: z.number()})).optional(),
   // When each diagram action happens, in seconds from the scene start (#125): set in the render props.
@@ -78,6 +81,8 @@ export const videoSchema = z.object({
   }).optional(),
   // The episode this one retells with a different palette (#92).
   twinOf: idSchema.optional(),
+  // Vital Signs: every scene is drawn on a heart-rate monitor (src/video/monitor/MonitorScene.tsx).
+  monitor: monitorSchema.optional(),
   audio: z.object({
     voiceover: z.string().optional(),
     voice: z.object({
