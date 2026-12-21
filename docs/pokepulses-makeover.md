@@ -6,7 +6,7 @@ A proposal, not yet a decision. Nothing in the show profile, writer or style gui
 
 What the 150 Gen 1 drafts and the recorded numbers show:
 
-1. **One shape for every episode.** Every draft has six scenes: hook, evidence, escalation, two payoffs and a verdict. The subject-only artwork rule means the same picture sits in every scene on a dark background, so the visual never changes.
+1. **One shape for every episode.** 156 of the 158 drafts have six scenes: hook, evidence, escalation, two payoffs and a verdict. The subject-only artwork rule means the same picture sits in every scene on a dark background, so the visual never changes.
 2. **One Pokédex line stretched to 30 seconds.** Most episodes take one entry and say it again in each scene. Gengar's says "nearly ten degrees" in four of its six scenes.
 3. **Pokédex order.** Bulbasaur to Mew in order made the feed predictable, and the starters, which went first, got the fewest views (Bulbasaur 35, Charizard 6 by Oct 28).
 4. **Generic endings.** "Would you hide, or investigate?" asks nothing a fan would argue about.
@@ -21,7 +21,7 @@ Each episode is a question about one Pokémon, answered with three clues taken f
 
 - **Story:** clue, clue, clue, twist, verdict. Each clue names its game and year on screen. No fact is said twice. The twist comes from the clues contradicting each other, or from a later game changing the story.
 - **Visual:** an evidence-card layout. Each clue is a card stamped with the game and year over the artwork, a clue counter runs 1/3, 2/3, 3/3, and the last scene stamps CASE CLOSED or UNSOLVED. Type and stat clues use the existing type-shift, meter and bars primitives, so layouts change from scene to scene.
-- **Research:** PokéAPI already returns every game's Pokédex text (`flavor_text_entries`). Gen 2 Pokémon have 15 to 25 entries across 25 years, which is plenty for three clues that disagree.
+- **Research:** PokéAPI already returns every game's Pokédex text (`flavor_text_entries`). Sudowoodo alone has 19 different English entries from Gold to Legends: Arceus, which is plenty for three clues that disagree.
 - **Rights:** unchanged. Only the subject's artwork, and game names are text.
 - **Build:** one new archetype (`case-file`), one evidence-card scene layout, and writer and critic rules: at least three games cited, no repeated fact, five to seven scenes.
 
