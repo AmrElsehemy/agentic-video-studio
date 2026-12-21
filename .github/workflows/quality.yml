@@ -288,7 +288,7 @@ jobs:
             npm run check:render -- "$id" || failed="$failed $id"
             echo "::endgroup::"
           done
-          if [ -n "$failed" ]; then echo "::error::Video critic or render check found blocking issues in:$failed"; exit 1; fi
+          if [ -n "$failed" ]; then node scripts/ci-annotate.mjs $failed; echo "::error::Video critic or render check found blocking issues in:$failed"; exit 1; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
