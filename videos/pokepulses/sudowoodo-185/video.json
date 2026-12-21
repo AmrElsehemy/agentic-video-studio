@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "id": "sudowoodo-185",
+  "show": {
+    "id": "pokepulses",
+    "name": "PokePulses",
+    "handle": "@PokePulses",
+    "wordmark": {
+      "lead": "POKE",
+      "accent": "PULSES"
+    },
+    "fonts": {
+      "display": "Bebas Neue",
+      "body": "system"
+    }
+  },
+  "title": "Sudowoodo Has a Pulse, and That's the Problem",
+  "direction": {
+    "engineVersion": 2,
+    "storyPattern": "vital-signs",
+    "numberRelevant": false,
+    "premise": "Sudowoodo pretends to be a tree, but Pokédex entries from Gold to Legends: Arceus keep exposing it as rock.",
+    "audiencePromise": "Watch three scans from different games diagnose the worst disguise in Johto.",
+    "openLoop": "If this tree has a pulse, what is it really?",
+    "payoff": "Every scan says rock, not tree, yet fans love it so much it has its own magazine.",
+    "targetEmotion": "surprise",
+    "engagementQuestion": "Worst disguise in Johto, or the best?",
+    "targetSecondsBetweenVisualChanges": 0.7
+  },
+  "subject": {
+    "name": "Sudowoodo",
+    "category": "Imitation Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/185.png",
+    "identifier": "#185"
+  },
+  "related": [],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#08100d",
+    "surface": "#13241c",
+    "primary": "#6ee25c",
+    "secondary": "#a8794a",
+    "ink": "#eef6ea"
+  },
+  "monitor": {
+    "patient": "#185",
+    "claim": "TREE"
+  },
+  "audio": {
+    "music": "generated/sudowoodo-185-bed.wav",
+    "musicVolume": 0.09,
+    "bed": {
+      "bpm": 126,
+      "notes": [
+        110,
+        130.81,
+        146.83,
+        164.81,
+        146.83,
+        130.81,
+        98,
+        130.81
+      ]
+    },
+    "voice": {
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "voice": "marin",
+      "instructions": "Calm, dry clinician at first, like reading a chart, then amused. Stress pulse, rock, rains, green and magazine. Speed up slightly at the alarm. Pause before the final either-or question.",
+      "speed": 1.12,
+      "output": "generated/sudowoodo-185-voice.wav"
+    }
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "assets": [
+      {
+        "kind": "Sudowoodo official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/185.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Pilot episode: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ],
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    }
+  },
+  "scenes": [
+    {
+      "id": "tree-has-a-pulse",
+      "durationSeconds": 3.8,
+      "beat": "hook",
+      "role": "hook",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "THIS TREE HAS A PULSE",
+      "narration": "This tree has a pulse.",
+      "caption": "THIS TREE HAS A PULSE",
+      "visual": "hook",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-composition",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "macro",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "CLOSER TO ROCK",
+      "narration": "Scan one, Gold: its body reads closer to rock than plant.",
+      "caption": "GOLD: CLOSER TO ROCK THAN PLANT",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "COMPOSITION",
+          "lines": [],
+          "gauge": {
+            "left": "PLANT",
+            "right": "ROCK",
+            "to": 0.92
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-rain",
+      "durationSeconds": 5.8,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "HIDES FROM THE RAIN",
+      "narration": "Scan two: it runs from rain. Water hits rock twice as hard.",
+      "caption": "RAIN? IT RUNS.",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "WEATHER RESPONSE",
+          "lines": [
+            {
+              "text": "HIDES FROM THE RAIN",
+              "tone": "ink"
+            },
+            {
+              "text": "WATER → ROCK ×2",
+              "tone": "alert"
+            }
+          ]
+        },
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "scan-winter",
+      "durationSeconds": 5.1,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "GREEN ALL YEAR",
+      "narration": "Scan three, Ruby: its arms stay green all winter. Busted.",
+      "caption": "GREEN IN WINTER = FAKE",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "SEASON CHECK",
+          "lines": [
+            {
+              "text": "SEASON: WINTER",
+              "tone": "cold"
+            },
+            {
+              "text": "ARMS: STILL GREEN",
+              "tone": "good"
+            }
+          ]
+        },
+        "weather": "winter"
+      }
+    },
+    {
+      "id": "fan-magazine",
+      "durationSeconds": 5.8,
+      "beat": "twist",
+      "role": "twist",
+      "shot": "impact",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "IT HAS A MAGAZINE",
+      "narration": "Diagnosis: fake tree. Yet Ultra Sun says it has its own magazine.",
+      "caption": "FAKE TREE. OWN MAGAZINE.",
+      "visual": "tradeoff",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "ULTRA SUN",
+          "title": "DIAGNOSIS",
+          "lines": [
+            {
+              "text": "FAKE TREE",
+              "tone": "alert"
+            },
+            {
+              "text": "FAN MAGAZINES: 1",
+              "tone": "ink"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "worst-or-best",
+      "durationSeconds": 5.8,
+      "beat": "verdict",
+      "role": "interaction",
+      "shot": "interaction",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "WORST OR BEST DISGUISE?",
+      "narration": "Even kids see through it. Worst disguise in Johto, or the best?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "visual": "cta",
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "LEGENDS: ARCEUS",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "CAN'T FOOL A CHILD",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "NOT A TREE"
+        },
+        "next": "CLASSIFIED"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Sudowoodo",
+      "url": "https://www.pokemon.com/us/pokedex/sudowoodo"
+    },
+    {
+      "label": "PokéAPI — Sudowoodo species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/185"
+    },
+    {
+      "label": "PokéAPI — Sudowoodo (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/185"
+    },
+    {
+      "label": "Bulbapedia — Sudowoodo",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sudowoodo_(Pok%C3%A9mon)"
+    }
+  ]
+}
