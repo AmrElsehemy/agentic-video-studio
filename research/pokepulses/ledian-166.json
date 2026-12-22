@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "ledian-166",
+  "number": 166,
+  "index": "#166",
+  "name": "Ledian",
+  "slug": "ledian",
+  "category": "Five Star Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "heightMeters": 1.4,
+  "weightKg": 35.6,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "When the stars flicker in the night sky, it flutters about, scattering a glowing powder."
+    },
+    {
+      "game": "Silver",
+      "text": "The star patterns on its back grow larger or smaller depending on the number of stars in the night sky."
+    },
+    {
+      "game": "Crystal",
+      "text": "In the daytime when it gets warm, it curls up inside a big leaf and drifts off into a deep slumber."
+    },
+    {
+      "game": "Ruby",
+      "text": "It is said that in lands with clean air, where the stars fill the sky, there live LEDIAN in countless numbers. There is a good reason for this - the POKéMON uses the light of the stars as its energy."
+    },
+    {
+      "game": "Emerald",
+      "text": "It is said that in lands with clean air, where the stars fill the sky, there live many LEDIAN. For good reason, they use the light of the stars as energy."
+    },
+    {
+      "game": "Diamond",
+      "text": "It uses starlight as energy. When more stars appear at night, the patterns on its back grow larger."
+    },
+    {
+      "game": "Soulsilver",
+      "text": "The spot patterns on its back grow larger or smaller depending on the number of stars in the night sky."
+    },
+    {
+      "game": "Omega Ruby",
+      "text": "It is said that in lands with clean air, where the stars fill the sky, there live Ledian in countless numbers. There is a good reason for this—the Pokémon uses the light of the stars as its energy."
+    },
+    {
+      "game": "Sun",
+      "text": "While it’s believed that starlight provides it with energy, this Pokémon also loves to eat berries. In the daytime, it curls up in the grass to sleep."
+    },
+    {
+      "game": "Moon",
+      "text": "In battle, it throws punches with all four arms. The power of each individual blow is piddly, so it aims to win by quantity rather than quality."
+    },
+    {
+      "game": "Ultra Sun",
+      "text": "It’s said that the patterns on its back are related to the stars in the night sky, but the details of that relationship remain unclear."
+    },
+    {
+      "game": "Ultra Moon",
+      "text": "It flies through the night sky, sprinkling sparkly dust. According to some, if that dust sticks to you, good things will happen to you."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Ledyba",
+      "index": "#165",
+      "stage": 1,
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+      "isSubject": false
+    },
+    {
+      "name": "Ledian",
+      "index": "#166",
+      "stage": 2,
+      "evolvesFrom": "Ledyba",
+      "method": "Level Up, level 18",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png",
+      "isSubject": true
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Ledian",
+      "url": "https://www.pokemon.com/us/pokedex/ledian",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Ledian",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Ledian_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Ledian",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/166",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

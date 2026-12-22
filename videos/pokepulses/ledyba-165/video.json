@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 2,
+  "id": "ledyba-165",
+  "show": {
+    "id": "pokepulses",
+    "name": "PokePulses",
+    "handle": "@PokePulses",
+    "wordmark": {
+      "lead": "POKE",
+      "accent": "PULSES"
+    },
+    "fonts": {
+      "display": "Bebas Neue",
+      "body": "system"
+    }
+  },
+  "title": "Ledyba Talks in Smells",
+  "direction": {
+    "engineVersion": 2,
+    "storyPattern": "vital-signs",
+    "numberRelevant": false,
+    "premise": "Ledyba is too timid to move alone, and the Pokédex says it talks to its swarm through scent.",
+    "audiencePromise": "Three scans from different games decode how a timid bug communicates.",
+    "openLoop": "What does a Ledyba smell like when it is angry?",
+    "payoff": "It huddles in the cold, sends messages by scent, and its smell turns sour when it is angry.",
+    "targetEmotion": "curiosity",
+    "engagementQuestion": "Weak, or wise?",
+    "targetSecondsBetweenVisualChanges": 0.7
+  },
+  "subject": {
+    "name": "Ledyba",
+    "category": "Five Star Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+    "identifier": "#165"
+  },
+  "related": [],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#140808",
+    "surface": "#271212",
+    "primary": "#ff5a4f",
+    "secondary": "#f2d04a",
+    "ink": "#fbeeee"
+  },
+  "monitor": {
+    "patient": "#165",
+    "claim": "LONE BUG"
+  },
+  "audio": {
+    "music": "generated/ledyba-165-bed.wav",
+    "musicVolume": 0.09,
+    "bed": {
+      "bpm": 126,
+      "notes": [
+        110,
+        130.81,
+        146.83,
+        164.81,
+        146.83,
+        130.81,
+        98,
+        130.81
+      ]
+    },
+    "voice": {
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "voice": "marin",
+      "instructions": "Gentle clinician, a little amused. Stress alone, cold, scent and sour. Pause before the final either-or question.",
+      "speed": 1.12,
+      "output": "generated/ledyba-165-voice.wav"
+    }
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "assets": [
+      {
+        "kind": "Ledyba official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ],
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    }
+  },
+  "scenes": [
+    {
+      "id": "talks-in-smells",
+      "durationSeconds": 3.8,
+      "beat": "hook",
+      "role": "hook",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "IT TALKS IN SMELLS",
+      "narration": "This bug talks in smells.",
+      "caption": "IT TALKS IN SMELLS",
+      "visual": "hook",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-alone",
+      "durationSeconds": 4.6,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "macro",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "TOO SCARED ALONE",
+      "narration": "Scan one, Gold: alone, it’s too afraid to move.",
+      "caption": "GOLD: NEEDS A CROWD",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "SOCIAL CHECK",
+          "lines": [
+            {
+              "text": "ALONE: WON’T MOVE",
+              "tone": "cold"
+            },
+            {
+              "text": "IN A GROUP: ACTIVE",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-cold",
+      "durationSeconds": 5.9,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "A COLD-WEATHER HUDDLE",
+      "narration": "Scan two, Silver: when it turns cold, they cluster to keep warm.",
+      "caption": "SILVER: HUDDLE FOR HEAT",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "COLD RESPONSE",
+          "lines": [
+            {
+              "text": "WEATHER: COLD",
+              "tone": "cold"
+            },
+            {
+              "text": "RESPONSE: HUDDLE",
+              "tone": "good"
+            }
+          ]
+        },
+        "weather": "winter"
+      }
+    },
+    {
+      "id": "scan-scent",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "MESSAGES BY SCENT",
+      "narration": "Scan three, Ruby: fluid from its legs carries feelings by scent.",
+      "caption": "RUBY: SMELL = WORDS",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "SIGNAL SOURCE",
+          "lines": [
+            {
+              "text": "LEG FLUID: SCENTED",
+              "tone": "ink"
+            },
+            {
+              "text": "NEW SCENT = NEW MOOD",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "anger-smells-sour",
+      "durationSeconds": 4.5,
+      "beat": "twist",
+      "role": "twist",
+      "shot": "impact",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "ANGER SMELLS SOUR",
+      "narration": "Moon: when it gets angry, the smell turns sour.",
+      "caption": "YOU CAN SMELL ITS MOOD",
+      "visual": "tradeoff",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "MOON",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "MOOD: ANGRY",
+              "tone": "alert"
+            },
+            {
+              "text": "ODOR: SOUR",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "weak-or-wise",
+      "durationSeconds": 5.4,
+      "beat": "verdict",
+      "role": "interaction",
+      "shot": "interaction",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "WEAK OR WISE?",
+      "narration": "Cowards that team up to guard the nest. Weak, or wise?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "visual": "cta",
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "ULTRA MOON",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "TEAMS UP TO GUARD NEST",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "SCENT TALKER"
+        },
+        "next": "LEDIAN"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Ledyba",
+      "url": "https://www.pokemon.com/us/pokedex/ledyba"
+    },
+    {
+      "label": "PokéAPI — Ledyba species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/165"
+    },
+    {
+      "label": "PokéAPI — Ledyba (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/165"
+    },
+    {
+      "label": "Bulbapedia — Ledyba",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Ledyba_(Pok%C3%A9mon)"
+    }
+  ]
+}

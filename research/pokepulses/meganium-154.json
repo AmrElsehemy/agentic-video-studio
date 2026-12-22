@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "meganium-154",
+  "number": 154,
+  "index": "#154",
+  "name": "Meganium",
+  "slug": "meganium",
+  "category": "Herb Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Grass"
+  ],
+  "heightMeters": 1.8,
+  "weightKg": 100.5,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "The aroma that rises from its petals contains a substance that calms aggressive feelings."
+    },
+    {
+      "game": "Silver",
+      "text": "MEGANIUM's breath has the power to revive dead grass and plants. It can make them healthy again."
+    },
+    {
+      "game": "Crystal",
+      "text": "Anyone who stands beside it becomes refreshed, just as if they were relaxing in a sunny forest."
+    },
+    {
+      "game": "Ruby",
+      "text": "The fragrance of MEGANIUM’s flower soothes and calms emotions. In battle, this POKéMON gives off more of its becalming scent to blunt the foe’s fighting spirit."
+    },
+    {
+      "game": "Emerald",
+      "text": "The fragrance of a MEGANIUM’s flower soothes and calms emotions. In battle, it gives off more of its becalming scent to blunt the foe’s fighting spirit."
+    },
+    {
+      "game": "Firered",
+      "text": "MEGANIUM’s breath has the power to revive dead grass and plants. It can make them healthy again."
+    },
+    {
+      "game": "Diamond",
+      "text": "Its breath has the fantastic ability to revive dead plants and flowers."
+    },
+    {
+      "game": "Scarlet",
+      "text": "Anyone who stands beside it becomes refreshed, just as if they were soaking in the soothing atmosphere of a forest."
+    },
+    {
+      "game": "Violet",
+      "text": "Meganium’s breath holds within it the power to revive grasses and plants that have withered."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Chikorita",
+      "index": "#152",
+      "stage": 1,
+      "types": [
+        "Grass"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
+      "isSubject": false
+    },
+    {
+      "name": "Bayleef",
+      "index": "#153",
+      "stage": 2,
+      "evolvesFrom": "Chikorita",
+      "method": "Level Up, level 16",
+      "types": [
+        "Grass"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
+      "isSubject": false
+    },
+    {
+      "name": "Meganium",
+      "index": "#154",
+      "stage": 3,
+      "evolvesFrom": "Bayleef",
+      "method": "Level Up, level 32",
+      "types": [
+        "Grass"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
+      "isSubject": true
+    }
+  ],
+  "varieties": [
+    {
+      "name": "Meganium Mega",
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "heightMeters": 2.4,
+      "weightKg": 201,
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10282.png"
+    }
+  ],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Meganium",
+      "url": "https://www.pokemon.com/us/pokedex/meganium",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Meganium",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Meganium_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Meganium",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/154",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

@@ -14,18 +14,18 @@
       "body": "system"
     }
   },
-  "title": "Cyndaquil's Tired Flames Start Sputtering",
+  "title": "Cyndaquil Is Shy, and Heavily Armed",
   "direction": {
     "engineVersion": 2,
-    "storyPattern": "mechanic",
+    "storyPattern": "vital-signs",
     "numberRelevant": false,
-    "premise": "Cyndaquil's tiredness appears as sputtering flames caused by incomplete combustion.",
-    "audiencePromise": "See how Cyndaquil's back turns fatigue into a visible flame signal.",
-    "openLoop": "Why do Cyndaquil's flames sputter instead of simply growing weaker?",
-    "payoff": "Its back works like a visible tiredness meter: vigorous when angry, sputtering when tired.",
+    "premise": "Cyndaquil spends its life curled in a timid ball, yet the Pokédex keeps warning about the fire on its back.",
+    "audiencePromise": "Three scans from different games check how dangerous a shy ball can be.",
+    "openLoop": "How much fire is hiding in that timid ball?",
+    "payoff": "Its flames grow when it is angry or startled, and Legends: Arceus says it harbors tremendous firepower.",
     "targetEmotion": "surprise",
-    "engagementQuestion": "Better detail: a flame meter or a weird science quirk?",
-    "targetSecondsBetweenVisualChanges": 0.65
+    "engagementQuestion": "Coward, or powerhouse?",
+    "targetSecondsBetweenVisualChanges": 0.7
   },
   "subject": {
     "name": "Cyndaquil",
@@ -33,31 +33,22 @@
     "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
     "identifier": "#155"
   },
-  "related": [
-    {
-      "name": "Typhlosion",
-      "relation": "evolves-to",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
-      "identifier": "#157"
-    },
-    {
-      "name": "Quilava",
-      "relation": "evolves-to",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "identifier": "#156"
-    }
-  ],
+  "related": [],
   "format": {
     "width": 1080,
     "height": 1920,
     "fps": 30
   },
   "palette": {
-    "background": "#101820",
-    "surface": "#1C2833",
-    "primary": "#F28C28",
-    "secondary": "#F5C542",
-    "ink": "#FFF4D6"
+    "background": "#120a07",
+    "surface": "#241510",
+    "primary": "#ff8a3d",
+    "secondary": "#3c6fd8",
+    "ink": "#fbf0e6"
+  },
+  "monitor": {
+    "patient": "#155",
+    "claim": "SHY"
   },
   "audio": {
     "music": "generated/cyndaquil-155-bed.wav",
@@ -79,7 +70,7 @@
       "provider": "openai",
       "model": "gpt-4o-mini-tts",
       "voice": "marin",
-      "instructions": "Sound like a knowledgeable fan sharing a surprising detail. Keep the pace quick, warm, and clear. Punch the words tired, sputter, and incomplete combustion. Pause briefly before the final either-or question.",
+      "instructions": "Gentle clinician who slowly gets nervous. Stress timid, hottest, sputter and tremendous. Pause before the final either-or question.",
       "speed": 1.12,
       "output": "generated/cyndaquil-155-voice.wav"
     }
@@ -95,8 +86,8 @@
         "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
         "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
         "licenseStatus": "permission-required",
-        "publicReleaseApproved": true,
-        "notes": "No licence. Cleared for publication by a legal review (Amr Elsehemy (channel owner), 2026-09-30); see rights.artworkReview."
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
       }
     ],
     "artworkReview": {
@@ -107,128 +98,163 @@
   },
   "scenes": [
     {
-      "id": "tired-flames-sputter",
+      "id": "shy-and-armed",
       "durationSeconds": 3.8,
       "beat": "hook",
       "role": "hook",
-      "shot": "impact",
-      "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "CYND A QUIL'S FIRE",
-      "headline": "TIRED FIRE SPUTTERS",
-      "narration": "When Cyndaquil is tired, its flames sputter.",
-      "caption": "TIREDNESS HAS A FLAME SIGNAL",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "THIS SHY BALL IS ARMED",
+      "narration": "This shy ball is armed.",
+      "caption": "THIS SHY BALL IS ARMED",
       "visual": "hook",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "accent": "#F28C28"
-    },
-    {
-      "id": "angry-flames-burn",
-      "durationSeconds": 4.8,
-      "beat": "evidence",
-      "role": "evidence",
-      "shot": "macro",
-      "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "WHEN IT'S ANGRY",
-      "headline": "ANGER MAKES FIRE VIGOROUS",
-      "narration": "When Cyndaquil is angry, flames from its back burn vigorously.",
-      "caption": "ANGRY = VIGOROUS FLAMES",
-      "visual": "gauntlet",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "accent": "#F5C542",
-      "facts": [
-        "BACK FLAMES",
-        "VIGOROUS FIRE"
-      ]
-    },
-    {
-      "id": "fitful-flame-bursts",
-      "durationSeconds": 4.8,
-      "beat": "escalation",
-      "role": "escalation",
-      "shot": "comparison",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "WHEN IT'S TIRED",
-      "headline": "THE PATTERN BREAKS",
-      "narration": "But tiredness changes the flame pattern into fitful, uneven bursts.",
-      "caption": "FITFUL • UNEVEN • SPUTTERING",
-      "visual": "advantage",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "accent": "#D96B27",
-      "facts": [
-        "FITFUL BURSTS",
-        "UNEVENT FLAME"
-      ]
-    },
-    {
-      "id": "incomplete-combustion",
-      "durationSeconds": 5.2,
-      "beat": "payoff",
-      "role": "payoff",
-      "shot": "tracking",
-      "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "THE TECHNICAL DETAIL",
-      "headline": "NOT JUST WEAK FIRE",
-      "narration": "The Pokédex calls those sputters incomplete combustion, not simply weak fire.",
-      "caption": "INCOMPLETE COMBUSTION",
-      "visual": "race",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "accent": "#C95432",
-      "facts": [
-        "INCOMPLETE COMBUSTION"
-      ],
-      "primitive": {
-        "kind": "checklist",
-        "items": [
-          {
-            "label": "WEAK FIRE ONLY",
-            "met": false
-          },
-          {
-            "label": "INCOMPLETE COMBUSTION",
-            "met": true
-          }
-        ]
+      "vitals": {
+        "trace": "hook"
       }
     },
     {
-      "id": "flame-tiredness-meter",
-      "durationSeconds": 5.2,
-      "beat": "payoff",
-      "role": "payoff",
-      "shot": "impact",
+      "id": "scan-posture",
+      "durationSeconds": 5.4,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "macro",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "THE VISIBLE RULE",
-      "headline": "A FLAME-POWER METER",
-      "narration": "So its back becomes a visible tiredness meter: steady or sputtering.",
-      "caption": "STEADY → SPUTTERING",
-      "visual": "tradeoff",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "accent": "#F28C28",
-      "facts": [
-        "VIGOROUS FLAMES",
-        "SPUTTERING FLAME"
-      ]
+      "beatEverySeconds": 0.7,
+      "headline": "ALWAYS CURLED UP",
+      "narration": "Scan one, Gold: timid, and always curled up in a ball.",
+      "caption": "GOLD: A TIMID BALL",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "POSTURE",
+          "lines": [
+            {
+              "text": "CURLED IN A BALL",
+              "tone": "ink"
+            },
+            {
+              "text": "TEMPERAMENT: TIMID",
+              "tone": "cold"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "flame-meter-or-quirk",
-      "durationSeconds": 4.8,
+      "id": "scan-anger",
+      "durationSeconds": 5.7,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "ANGER TURNS UP THE HEAT",
+      "narration": "Scan two, Crystal: the fire on its back burns hottest when angry.",
+      "caption": "CRYSTAL: ANGRY = HOTTER",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "BACK FLAMES",
+          "lines": [],
+          "gauge": {
+            "left": "CALM",
+            "right": "ANGRY",
+            "to": 0.9
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-fuel",
+      "durationSeconds": 5,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "LOW BATTERY FLAMES",
+      "narration": "Scan three, Ruby: when it is tired, its flames sputter.",
+      "caption": "RUBY: TIRED = SPUTTER",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "FUEL CHECK",
+          "lines": [
+            {
+              "text": "TIRED: FLAMES SPUTTER",
+              "tone": "warn"
+            },
+            {
+              "text": "INCOMPLETE COMBUSTION",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tremendous-firepower",
+      "durationSeconds": 4.3,
+      "beat": "twist",
+      "role": "twist",
+      "shot": "impact",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "TREMENDOUS FIREPOWER",
+      "narration": "Legends: Arceus warns this timid ball harbors tremendous firepower.",
+      "caption": "SHY. NOT HARMLESS.",
+      "visual": "tradeoff",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "LEGENDS: ARCEUS",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "FIREPOWER: TREMENDOUS",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coward-or-powerhouse",
+      "durationSeconds": 5,
       "beat": "verdict",
       "role": "interaction",
       "shot": "interaction",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "YOUR VERDICT",
-      "headline": "METER OR SCIENCE QUIRK?",
-      "narration": "Better detail: a flame meter or a weird science quirk?",
-      "caption": "FLAME METER OR SCIENCE QUIRK?",
+      "beatEverySeconds": 0.7,
+      "headline": "COWARD OR POWERHOUSE?",
+      "narration": "Startle it and the flames burn harder. Coward, or powerhouse?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
       "visual": "cta",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "accent": "#F5C542"
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "STARTLED: MORE FIRE",
+              "tone": "warn"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "SHY, ARMED"
+        },
+        "next": "QUILAVA"
+      }
     }
   ],
   "sources": [
@@ -237,12 +263,16 @@
       "url": "https://www.pokemon.com/us/pokedex/cyndaquil"
     },
     {
-      "label": "Bulbapedia — Cyndaquil",
-      "url": "https://bulbapedia.bulbagarden.net/wiki/Cyndaquil_(Pok%C3%A9mon)"
+      "label": "PokéAPI — Cyndaquil species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/155"
     },
     {
-      "label": "PokéAPI — Cyndaquil",
-      "url": "https://pokeapi.co/api/v2/pokemon-species/155"
+      "label": "PokéAPI — Cyndaquil (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/155"
+    },
+    {
+      "label": "Bulbapedia — Cyndaquil",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Cyndaquil_(Pok%C3%A9mon)"
     }
   ]
 }

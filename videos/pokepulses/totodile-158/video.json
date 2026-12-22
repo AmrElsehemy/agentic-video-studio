@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "id": "totodile-158",
+  "show": {
+    "id": "pokepulses",
+    "name": "PokePulses",
+    "handle": "@PokePulses",
+    "wordmark": {
+      "lead": "POKE",
+      "accent": "PULSES"
+    },
+    "fonts": {
+      "display": "Bebas Neue",
+      "body": "system"
+    }
+  },
+  "title": "Totodile Thinks It’s Just Playing",
+  "direction": {
+    "engineVersion": 2,
+    "storyPattern": "vital-signs",
+    "numberRelevant": false,
+    "premise": "Totodile looks like a playful little starter, but every Pokédex entry is a warning about its bite.",
+    "audiencePromise": "Three scans from different games measure the most dangerous nip in Johto.",
+    "openLoop": "How bad can a playful nip be?",
+    "payoff": "It bites anything that moves, and what it thinks is a playful nip can cause serious injury.",
+    "targetEmotion": "surprise",
+    "engagementQuestion": "Cute, or a walking hazard?",
+    "targetSecondsBetweenVisualChanges": 0.7
+  },
+  "subject": {
+    "name": "Totodile",
+    "category": "Big Jaw Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+    "identifier": "#158"
+  },
+  "related": [],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#06101a",
+    "surface": "#0f1f30",
+    "primary": "#4fb6ff",
+    "secondary": "#ff5d5d",
+    "ink": "#eaf4fc"
+  },
+  "monitor": {
+    "patient": "#158",
+    "claim": "PLAYFUL"
+  },
+  "audio": {
+    "music": "generated/totodile-158-bed.wav",
+    "musicVolume": 0.09,
+    "bed": {
+      "bpm": 126,
+      "notes": [
+        110,
+        130.81,
+        146.83,
+        164.81,
+        146.83,
+        130.81,
+        98,
+        130.81
+      ]
+    },
+    "voice": {
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "voice": "marin",
+      "instructions": "Cheerful clinician who keeps flinching. Stress crush, anything, back and serious. Pause before the final either-or question.",
+      "speed": 1.12,
+      "output": "generated/totodile-158-voice.wav"
+    }
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "assets": [
+      {
+        "kind": "Totodile official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ],
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    }
+  },
+  "scenes": [
+    {
+      "id": "thinks-its-playing",
+      "durationSeconds": 3.8,
+      "beat": "hook",
+      "role": "hook",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "IT THINKS IT’S PLAYING",
+      "narration": "It thinks it’s just playing.",
+      "caption": "IT THINKS IT’S PLAYING",
+      "visual": "hook",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-jaws",
+      "durationSeconds": 4.9,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "macro",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "JAWS THAT CRUSH",
+      "narration": "Scan one, Gold: its jaws are capable of crushing anything.",
+      "caption": "GOLD: CRUSHES ANYTHING",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "JAW STRENGTH",
+          "lines": [],
+          "gauge": {
+            "left": "GENTLE",
+            "right": "CRUSHING",
+            "to": 0.95
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-trigger",
+      "durationSeconds": 4.6,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "IF IT MOVES, IT BITES",
+      "narration": "Scan two, Silver: it bites anything that moves. Anything.",
+      "caption": "SILVER: NO HESITATION",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "BITE TRIGGER",
+          "lines": [
+            {
+              "text": "TARGET: ANYTHING MOVING",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-back",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "NEVER TURN AWAY",
+      "narration": "Scan three, Crystal: turning your back on it is not recommended.",
+      "caption": "CRYSTAL: WATCH YOUR BACK",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "SAFETY NOTE",
+          "lines": [
+            {
+              "text": "DON’T TURN YOUR BACK",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nip-that-injures",
+      "durationSeconds": 5.8,
+      "beat": "twist",
+      "role": "twist",
+      "shot": "impact",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "A NIP THAT INJURES",
+      "narration": "Ruby: it thinks it is playfully nipping. The bite causes serious injury.",
+      "caption": "PLAY BITE. REAL DAMAGE.",
+      "visual": "tradeoff",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "INTENT: PLAYFUL NIP",
+              "tone": "good"
+            },
+            {
+              "text": "DAMAGE: SERIOUS INJURY",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cute-or-hazard",
+      "durationSeconds": 5.4,
+      "beat": "verdict",
+      "role": "interaction",
+      "shot": "interaction",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "CUTE OR WALKING HAZARD?",
+      "narration": "Even its trainer must be careful. Cute, or a walking hazard?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "visual": "cta",
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "HEARTGOLD",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "TRAINER: BE CAREFUL",
+              "tone": "warn"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "BITER"
+        },
+        "next": "CROCONAW"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Totodile",
+      "url": "https://www.pokemon.com/us/pokedex/totodile"
+    },
+    {
+      "label": "PokéAPI — Totodile species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/158"
+    },
+    {
+      "label": "PokéAPI — Totodile (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/158"
+    },
+    {
+      "label": "Bulbapedia — Totodile",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Totodile_(Pok%C3%A9mon)"
+    }
+  ]
+}

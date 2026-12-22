@@ -1,0 +1,200 @@
+{
+  "id": "cyndaquil-155",
+  "title": "Cyndaquil Is Shy, and Heavily Armed",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Cyndaquil spends its life curled in a timid ball, yet the Pokédex keeps warning about the fire on its back.",
+  "audiencePromise": "Three scans from different games check how dangerous a shy ball can be.",
+  "openLoop": "How much fire is hiding in that timid ball?",
+  "payoff": "Its flames grow when it is angry or startled, and Legends: Arceus says it harbors tremendous firepower.",
+  "targetEmotion": "surprise",
+  "engagementQuestion": "Coward, or powerhouse?",
+  "subject": {
+    "name": "Cyndaquil",
+    "category": "Fire Mouse Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+    "identifier": "#155"
+  },
+  "palette": {
+    "background": "#120a07",
+    "surface": "#241510",
+    "primary": "#ff8a3d",
+    "secondary": "#3c6fd8",
+    "ink": "#fbf0e6"
+  },
+  "monitor": {
+    "patient": "#155",
+    "claim": "SHY"
+  },
+  "voice": {
+    "instructions": "Gentle clinician who slowly gets nervous. Stress timid, hottest, sputter and tremendous. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Cyndaquil official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "shy-and-armed",
+      "beat": "hook",
+      "headline": "THIS SHY BALL IS ARMED",
+      "narration": "This shy ball is armed.",
+      "caption": "THIS SHY BALL IS ARMED",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-posture",
+      "beat": "scan",
+      "headline": "ALWAYS CURLED UP",
+      "narration": "Scan one, Gold: timid, and always curled up in a ball.",
+      "caption": "GOLD: A TIMID BALL",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "POSTURE",
+          "lines": [
+            {
+              "text": "CURLED IN A BALL",
+              "tone": "ink"
+            },
+            {
+              "text": "TEMPERAMENT: TIMID",
+              "tone": "cold"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-anger",
+      "beat": "scan",
+      "headline": "ANGER TURNS UP THE HEAT",
+      "narration": "Scan two, Crystal: the fire on its back burns hottest when angry.",
+      "caption": "CRYSTAL: ANGRY = HOTTER",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "BACK FLAMES",
+          "lines": [],
+          "gauge": {
+            "left": "CALM",
+            "right": "ANGRY",
+            "to": 0.9
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-fuel",
+      "beat": "scan",
+      "headline": "LOW BATTERY FLAMES",
+      "narration": "Scan three, Ruby: when it is tired, its flames sputter.",
+      "caption": "RUBY: TIRED = SPUTTER",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "FUEL CHECK",
+          "lines": [
+            {
+              "text": "TIRED: FLAMES SPUTTER",
+              "tone": "warn"
+            },
+            {
+              "text": "INCOMPLETE COMBUSTION",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tremendous-firepower",
+      "beat": "twist",
+      "headline": "TREMENDOUS FIREPOWER",
+      "narration": "Legends: Arceus warns this timid ball harbors tremendous firepower.",
+      "caption": "SHY. NOT HARMLESS.",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "LEGENDS: ARCEUS",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "FIREPOWER: TREMENDOUS",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coward-or-powerhouse",
+      "beat": "verdict",
+      "headline": "COWARD OR POWERHOUSE?",
+      "narration": "Startle it and the flames burn harder. Coward, or powerhouse?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "SHY, ARMED"
+        },
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "STARTLED: MORE FIRE",
+              "tone": "warn"
+            }
+          ]
+        },
+        "next": "QUILAVA"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Cyndaquil",
+      "url": "https://www.pokemon.com/us/pokedex/cyndaquil",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Cyndaquil species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/155",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Cyndaquil (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/155",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Cyndaquil",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Cyndaquil_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

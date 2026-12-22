@@ -14,18 +14,18 @@
       "body": "system"
     }
   },
-  "title": "Chikorita’s Leaf Finds the Right Sun",
+  "title": "Chikorita's Leaf Is a Weather Station",
   "direction": {
     "engineVersion": 2,
-    "storyPattern": "profile",
+    "storyPattern": "vital-signs",
     "numberRelevant": false,
-    "premise": "Chikorita uses its head leaf to check humidity, temperature, and seek warm places.",
-    "audiencePromise": "Follow Chikorita’s leaf as it checks humidity, temperature, and seeks warm places.",
-    "openLoop": "Why does Chikorita need a leaf that checks the air before sunbathing?",
-    "payoff": "Its leaf checks humidity and temperature, and Chikorita uses it to seek warm places.",
-    "targetEmotion": "surprise",
-    "engagementQuestion": "A leaf that finds warmth: smart design or lucky habit?",
-    "targetSecondsBetweenVisualChanges": 0.72
+    "premise": "Chikorita looks like a houseplant, but its leaf reads the weather and its scent can stop a fight.",
+    "audiencePromise": "Three scans from different games show what that leaf really does.",
+    "openLoop": "What is that leaf on its head actually for?",
+    "payoff": "The leaf is a sensor and a shield, and its scent calms everyone in the battle.",
+    "targetEmotion": "curiosity",
+    "engagementQuestion": "Weak starter, or secret genius?",
+    "targetSecondsBetweenVisualChanges": 0.7
   },
   "subject": {
     "name": "Chikorita",
@@ -33,31 +33,22 @@
     "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
     "identifier": "#152"
   },
-  "related": [
-    {
-      "name": "Meganium",
-      "relation": "evolves-to",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "identifier": "#154"
-    },
-    {
-      "name": "Bayleef",
-      "relation": "evolves-to",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "identifier": "#153"
-    }
-  ],
+  "related": [],
   "format": {
     "width": 1080,
     "height": 1920,
     "fps": 30
   },
   "palette": {
-    "background": "#0B1220",
-    "surface": "#162235",
-    "primary": "#9BCF4A",
-    "secondary": "#F2C94C",
-    "ink": "#F7FBFF"
+    "background": "#07120b",
+    "surface": "#122417",
+    "primary": "#7fdc5a",
+    "secondary": "#f2c94c",
+    "ink": "#eef8e8"
+  },
+  "monitor": {
+    "patient": "#152",
+    "claim": "HOUSEPLANT"
   },
   "audio": {
     "music": "generated/chikorita-152-bed.wav",
@@ -79,7 +70,7 @@
       "provider": "openai",
       "model": "gpt-4o-mini-tts",
       "voice": "marin",
-      "instructions": "Sound like a knowledgeable fan sharing a surprising detail. Keep the pace quick, warm, and playful. Stress words like checks, warmth, and sunbathing. Pause before the twist and final question.",
+      "instructions": "Warm, curious clinician. Stress sensor, humidity, warm, sweet and genius. Slow down on the final either-or question.",
       "speed": 1.12,
       "output": "generated/chikorita-152-voice.wav"
     }
@@ -95,8 +86,8 @@
         "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
         "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
         "licenseStatus": "permission-required",
-        "publicReleaseApproved": true,
-        "notes": "No licence. Cleared for publication by a legal review (Amr Elsehemy (channel owner), 2026-09-30); see rights.artworkReview."
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
       }
     ],
     "artworkReview": {
@@ -107,130 +98,167 @@
   },
   "scenes": [
     {
-      "id": "finds-the-right-sun",
-      "durationSeconds": 4.4,
+      "id": "leaf-is-a-sensor",
+      "durationSeconds": 3.8,
       "beat": "hook",
       "role": "hook",
       "shot": "mystery",
       "subjectFocus": "hidden",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "LOOK CLOSER",
-      "headline": "THE LEAF HAS A JOB",
-      "narration": "Chikorita’s leaf checks humidity and temperature. Chikorita seeks warmth.",
-      "caption": "WHY DOES A LEAF NEED TO READ CONDITIONS?",
+      "beatEverySeconds": 0.7,
+      "headline": "THIS LEAF IS A SENSOR",
+      "narration": "This leaf is a sensor.",
+      "caption": "THIS LEAF IS A SENSOR",
       "visual": "hook",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "accent": "#9BCF4A"
-    },
-    {
-      "id": "checks-the-air",
-      "durationSeconds": 3.8,
-      "beat": "evidence",
-      "role": "evidence",
-      "shot": "tracking",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "FIRST CLUE",
-      "headline": "IT CHECKS THE AIR",
-      "narration": "That leaf can check both humidity and temperature.",
-      "caption": "TWO CONDITIONS. ONE LEAF.",
-      "visual": "gauntlet",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "accent": "#5BC0EB",
-      "facts": [
-        "HUMIDITY",
-        "TEMPERATURE"
-      ],
-      "primitive": {
-        "kind": "checklist",
-        "items": [
-          {
-            "label": "HUMIDITY",
-            "met": true
-          },
-          {
-            "label": "TEMPERATURE",
-            "met": true
-          }
-        ]
+      "vitals": {
+        "trace": "hook"
       }
     },
     {
-      "id": "seeks-warm-places",
-      "durationSeconds": 4.7,
-      "beat": "evidence",
+      "id": "scan-air",
+      "durationSeconds": 4.5,
+      "beat": "scan",
       "role": "evidence",
       "shot": "macro",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "IT USES ITS LEAF",
-      "headline": "IT SEEKS WARM PLACES",
-      "narration": "Chikorita uses the leaf to seek warm places and sunbathe.",
-      "caption": "THE LEAF HELPS PICK THE SPOT",
-      "visual": "advantage",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "accent": "#F2C94C",
-      "facts": [
-        "WARM PLACES",
-        "SUNBATHE"
-      ]
-    },
-    {
-      "id": "sunbathing-becomes-a-system",
-      "durationSeconds": 4.4,
-      "beat": "escalation",
-      "role": "escalation",
-      "shot": "comparison",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "THE PATTERN",
-      "headline": "SUNBATHING HAS A SYSTEM",
-      "narration": "Its leaf checks humidity and temperature. Chikorita loves sunlight.",
-      "caption": "READ THE AIR. FIND THE WARMTH.",
-      "visual": "race",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "accent": "#9BCF4A",
-      "facts": [
-        "CHECK CONDITIONS",
-        "FIND WARMTH"
-      ]
+      "beatEverySeconds": 0.7,
+      "headline": "A WEATHER STATION",
+      "narration": "Scan one, Silver: the leaf checks humidity and temperature.",
+      "caption": "SILVER: LEAF READS THE AIR",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "LEAF SENSOR",
+          "lines": [
+            {
+              "text": "READS HUMIDITY",
+              "tone": "good"
+            },
+            {
+              "text": "READS TEMPERATURE",
+              "tone": "good"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "reader-not-forecaster",
-      "durationSeconds": 5.2,
+      "id": "scan-warmth",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "IT HUNTS FOR SUN",
+      "narration": "Scan two, Crystal: it uses that leaf to find warm places.",
+      "caption": "CRYSTAL: FOLLOWS THE WARMTH",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "HEAT SEEKING",
+          "lines": [],
+          "gauge": {
+            "left": "SHADE",
+            "right": "SUN",
+            "to": 0.9
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-shield",
+      "durationSeconds": 6.2,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "LEAF AS A SHIELD",
+      "narration": "Scan three, Ruby: in battle it waves the leaf to keep foes back.",
+      "caption": "RUBY: KEEPS FOES AT BAY",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "BATTLE RESPONSE",
+          "lines": [
+            {
+              "text": "WAVES LEAF AT FOES",
+              "tone": "warn"
+            },
+            {
+              "text": "SWEET FRAGRANCE",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "calms-the-enemy",
+      "durationSeconds": 4.7,
       "beat": "twist",
       "role": "twist",
       "shot": "impact",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "THE CATCH",
-      "headline": "IT ALSO LOVES SUNBATHING",
-      "narration": "The leaf checks humidity and temperature, while Chikorita loves to sunbathe.",
-      "caption": "CHECK HUMIDITY AND TEMPERATURE",
+      "beatEverySeconds": 0.7,
+      "headline": "IT CALMS THE ENEMY",
+      "narration": "Emerald says its sweet scent becalms everyone in the fight.",
+      "caption": "SWEET SCENT. NO FIGHT.",
       "visual": "tradeoff",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "accent": "#F07B72",
-      "facts": [
-        "HUMIDITY",
-        "TEMPERATURE",
-        "SUNBATHING"
-      ]
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "EMERALD",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "SCENT CALMS BATTLERS",
+              "tone": "alert"
+            },
+            {
+              "text": "MOOD: FRIENDLY",
+              "tone": "good"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "smart-design-or-habit",
-      "durationSeconds": 4.8,
+      "id": "weak-or-genius",
+      "durationSeconds": 5.7,
       "beat": "verdict",
       "role": "interaction",
       "shot": "interaction",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "YOUR VERDICT",
-      "headline": "WHAT DO YOU CALL THAT?",
-      "narration": "A leaf that finds warmth: smart design or lucky habit?",
-      "caption": "CHOOSE YOUR READ",
+      "beatEverySeconds": 0.7,
+      "headline": "WEAK OR SECRET GENIUS?",
+      "narration": "Docile, sun-loving, and it calms foes. Weak starter, or secret genius?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
       "visual": "cta",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "accent": "#F2C94C"
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "X",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "DOCILE. LOVES THE SUN",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "PEACEMAKER"
+        },
+        "next": "BAYLEEF"
+      }
     }
   ],
   "sources": [
@@ -239,12 +267,16 @@
       "url": "https://www.pokemon.com/us/pokedex/chikorita"
     },
     {
-      "label": "Bulbapedia — Chikorita",
-      "url": "https://bulbapedia.bulbagarden.net/wiki/Chikorita_(Pok%C3%A9mon)"
+      "label": "PokéAPI — Chikorita species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/152"
     },
     {
-      "label": "PokéAPI — Chikorita",
-      "url": "https://pokeapi.co/api/v2/pokemon-species/152"
+      "label": "PokéAPI — Chikorita (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/152"
+    },
+    {
+      "label": "Bulbapedia — Chikorita",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Chikorita_(Pok%C3%A9mon)"
     }
   ]
 }

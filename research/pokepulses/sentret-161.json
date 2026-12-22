@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "sentret-161",
+  "number": 161,
+  "index": "#161",
+  "name": "Sentret",
+  "slug": "sentret",
+  "category": "Scout Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Normal"
+  ],
+  "heightMeters": 0.8,
+  "weightKg": 6,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "A very cautious POKéMON, it raises itself up using its tail to get a better view of its surroundings."
+    },
+    {
+      "game": "Silver",
+      "text": "It stands on its tail so it can see a long way. If it spots an enemy, it cries loudly to warn its kind."
+    },
+    {
+      "game": "Crystal",
+      "text": "When acting as a lookout, it warns others of danger by screeching and hitting the ground with its tail."
+    },
+    {
+      "game": "Ruby",
+      "text": "When SENTRET sleeps, it does so while another stands guard. The sentry wakes the others at the first sign of danger. When this POKéMON becomes separated from its pack, it becomes incapable of sleep due to fear."
+    },
+    {
+      "game": "Emerald",
+      "text": "They take turns standing guard when it is time to sleep. The sentry awakens the others if it senses danger. If one becomes separated, it turns sleepless with fear."
+    },
+    {
+      "game": "Diamond",
+      "text": "It has a very nervous nature. It stands up high on its tail so it can scan wide areas."
+    },
+    {
+      "game": "Scarlet",
+      "text": "This Pokémon is extremely cautious. Its supple tail is well muscled and firm to the touch."
+    },
+    {
+      "game": "Violet",
+      "text": "If it encounters a foe, it will stand up on its tail, making itself look bigger than usual to intimidate them."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Sentret",
+      "index": "#161",
+      "stage": 1,
+      "types": [
+        "Normal"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+      "isSubject": true
+    },
+    {
+      "name": "Furret",
+      "index": "#162",
+      "stage": 2,
+      "evolvesFrom": "Sentret",
+      "method": "Level Up, level 15",
+      "types": [
+        "Normal"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+      "isSubject": false
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Sentret",
+      "url": "https://www.pokemon.com/us/pokedex/sentret",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Sentret",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sentret_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Sentret",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/161",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

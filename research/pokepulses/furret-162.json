@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "furret-162",
+  "number": 162,
+  "index": "#162",
+  "name": "Furret",
+  "slug": "furret",
+  "category": "Long Body Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Normal"
+  ],
+  "heightMeters": 1.8,
+  "weightKg": 32.5,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "It makes a nest to suit its long and skinny body. The nest is impossible for other POKéMON to enter."
+    },
+    {
+      "game": "Silver",
+      "text": "There is no tell ing where the tail begins. Despite its short legs, it is quick at hunt ing RATTATA."
+    },
+    {
+      "game": "Crystal",
+      "text": "It lives in narrow burrows that fit its slim body. The deeper the nests go, the more maze like they become."
+    },
+    {
+      "game": "Ruby",
+      "text": "FURRET has a very slim build. When under attack, it can slickly squirm through narrow spaces and get away. In spite of its short limbs, this POKéMON is very nimble and fleet."
+    },
+    {
+      "game": "Emerald",
+      "text": "A FURRET has a very slim build. When under attack, it can squirm through narrow spaces and get away. In spite of its short limbs, it is very nimble and fleet."
+    },
+    {
+      "game": "Firered",
+      "text": "There is no telling where its tail begins. Despite its short legs, it is quick at hunting RATTATA."
+    },
+    {
+      "game": "Diamond",
+      "text": "The mother puts its offspring to sleep by curling up around them. It corners foes with speed."
+    },
+    {
+      "game": "Soulsilver",
+      "text": "There is no telling where the tail begins. Despite its short legs, it is quick and likes to chase RATTATA."
+    },
+    {
+      "game": "Scarlet",
+      "text": "It raises its offspring inside a long, narrow nest. Once they’re old enough, it takes them outside the nest to prepare them for independence."
+    },
+    {
+      "game": "Violet",
+      "text": "It is nimble and has a very flexible body. Even if you get ahold of it, it’ll slip right out of your arms."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Sentret",
+      "index": "#161",
+      "stage": 1,
+      "types": [
+        "Normal"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+      "isSubject": false
+    },
+    {
+      "name": "Furret",
+      "index": "#162",
+      "stage": 2,
+      "evolvesFrom": "Sentret",
+      "method": "Level Up, level 15",
+      "types": [
+        "Normal"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+      "isSubject": true
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Furret",
+      "url": "https://www.pokemon.com/us/pokedex/furret",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Furret",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Furret_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Furret",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/162",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

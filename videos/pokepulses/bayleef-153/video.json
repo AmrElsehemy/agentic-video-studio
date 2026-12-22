@@ -14,18 +14,18 @@
       "body": "system"
     }
   },
-  "title": "Bayleef Has Baby Trees Around Its Neck",
+  "title": "Bayleef's Neck Smells Like a Fight",
   "direction": {
     "engineVersion": 2,
-    "storyPattern": "profile",
+    "storyPattern": "vital-signs",
     "numberRelevant": false,
-    "premise": "Bayleef’s neck ring is more surprising than decoration: every curled leaf hides a small tree shoot.",
-    "audiencePromise": "Reveal what hides inside Bayleef’s neck leaves, then explain the fragrance they release.",
-    "openLoop": "Bayleef’s neck looks like a leaf ring, but what does each leaf contain?",
-    "payoff": "The collar hides tree shoots and releases a fragrance that makes people feel peppy.",
-    "targetEmotion": "debate",
-    "engagementQuestion": "Stranger for its shoots or its energizing scent?",
-    "targetSecondsBetweenVisualChanges": 0.72
+    "premise": "Bayleef looks gentle, but the Pokédex cannot agree whether its spicy scent heals you or makes you want to fight.",
+    "audiencePromise": "Three scans from different games test the strangest smell in Johto.",
+    "openLoop": "Does this scent calm you down or wind you up?",
+    "payoff": "Gold and Scarlet say it makes you want to fight, Silver says it restores health, and each neck leaf hides a tree shoot.",
+    "targetEmotion": "surprise",
+    "engagementQuestion": "Healer, or troublemaker?",
+    "targetSecondsBetweenVisualChanges": 0.7
   },
   "subject": {
     "name": "Bayleef",
@@ -33,31 +33,22 @@
     "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
     "identifier": "#153"
   },
-  "related": [
-    {
-      "name": "Meganium",
-      "relation": "evolves-to",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "identifier": "#154"
-    },
-    {
-      "name": "Chikorita",
-      "relation": "evolves-from",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "identifier": "#152"
-    }
-  ],
+  "related": [],
   "format": {
     "width": 1080,
     "height": 1920,
     "fps": 30
   },
   "palette": {
-    "background": "#101A16",
-    "surface": "#1C2B24",
-    "primary": "#8DBF45",
-    "secondary": "#D9A441",
-    "ink": "#F4F7E8"
+    "background": "#0a1208",
+    "surface": "#1a2814",
+    "primary": "#9ad94a",
+    "secondary": "#e0783a",
+    "ink": "#f1f6e6"
+  },
+  "monitor": {
+    "patient": "#153",
+    "claim": "GENTLE PLANT"
   },
   "audio": {
     "music": "generated/bayleef-153-bed.wav",
@@ -79,7 +70,7 @@
       "provider": "openai",
       "model": "gpt-4o-mini-tts",
       "voice": "marin",
-      "instructions": "Sound like a knowledgeable fan sharing a bizarre discovery. Keep the pace quick, warm, and lightly playful. Stress tree shoots and peppy. Pause briefly before the final either-or question.",
+      "instructions": "Dry clinician who keeps getting contradicted. Stress fight, health, tree and energizing. Pause before the final either-or question.",
       "speed": 1.12,
       "output": "generated/bayleef-153-voice.wav"
     }
@@ -95,8 +86,8 @@
         "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
         "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
         "licenseStatus": "permission-required",
-        "publicReleaseApproved": true,
-        "notes": "No licence. Cleared for publication by a legal review (Amr Elsehemy (channel owner), 2026-09-30); see rights.artworkReview."
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
       }
     ],
     "artworkReview": {
@@ -107,136 +98,167 @@
   },
   "scenes": [
     {
-      "id": "hidden-tree-shoots",
-      "durationSeconds": 4.2,
+      "id": "scent-picks-fights",
+      "durationSeconds": 3.8,
       "beat": "hook",
       "role": "hook",
       "shot": "mystery",
       "subjectFocus": "hidden",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "LOOK CLOSER",
-      "headline": "TREE SHOOTS HIDE INSIDE",
-      "narration": "Bayleef’s neck leaves each hold a small tree shoot.",
-      "caption": "NOT JUST A LEAF RING",
+      "beatEverySeconds": 0.7,
+      "headline": "THIS SCENT PICKS FIGHTS",
+      "narration": "This scent picks fights.",
+      "caption": "THIS SCENT PICKS FIGHTS",
       "visual": "hook",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "accent": "#8DBF45"
+      "vitals": {
+        "trace": "hook"
+      }
     },
     {
-      "id": "curled-neck-ring",
-      "durationSeconds": 4,
-      "beat": "evidence",
-      "role": "evidence",
-      "shot": "tracking",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "THE NECK RING",
-      "headline": "CURLED LEAVES FORM THE RING",
-      "narration": "Its neck is ringed by curled-up, tubular leaves.",
-      "caption": "A WHOLE RING AROUND ITS NECK",
-      "visual": "gauntlet",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "accent": "#8DBF45",
-      "facts": [
-        "CURLED LEAVES",
-        "TUBULAR LEAVES",
-        "NECK RING"
-      ]
-    },
-    {
-      "id": "shoot-inside-each-leaf",
-      "durationSeconds": 4.2,
-      "beat": "evidence",
+      "id": "scan-fight",
+      "durationSeconds": 5.7,
+      "beat": "scan",
       "role": "evidence",
       "shot": "macro",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "THE CUTAWAY REVEAL",
-      "headline": "EACH LEAF HIDES A SHOOT",
-      "narration": "Inside each tubular leaf is a small tree shoot.",
-      "caption": "THE RING IS FULL OF HIDDEN GROWTH",
-      "visual": "advantage",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "accent": "#D9A441",
-      "facts": [
-        "SMALL TREE SHOOT",
-        "INSIDE EACH LEAF",
-        "CLEAN CUTAWAY"
-      ]
-    },
-    {
-      "id": "peppy-fragrance",
-      "durationSeconds": 4.2,
-      "beat": "escalation",
-      "role": "escalation",
-      "shot": "comparison",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "THEN IT DOES MORE",
-      "headline": "THE SHOOTS RELEASE FRAGRANCE",
-      "narration": "That shoot’s fragrance makes people feel peppy and energetic.",
-      "caption": "A SPICY AROMA FROM THE COLLAR",
-      "visual": "race",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "accent": "#D9A441",
-      "facts": [
-        "SPICY AROMA",
-        "MAKES PEOPLE PEPPY",
-        "ENERGY BOOST"
-      ]
+      "beatEverySeconds": 0.7,
+      "headline": "SPICE THAT STARTS FIGHTS",
+      "narration": "Scan one, Gold: sniff its spicy neck and you want to fight.",
+      "caption": "GOLD: SNIFF IT, FIGHT IT",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "NECK AROMA",
+          "lines": [
+            {
+              "text": "SPICY SCENT",
+              "tone": "warn"
+            },
+            {
+              "text": "EFFECT: WANT TO FIGHT",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "shoots-not-trees",
-      "durationSeconds": 4.3,
+      "id": "scan-heal",
+      "durationSeconds": 4.5,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "NO WAIT, IT HEALS",
+      "narration": "Scan two, Silver: the same spicy aroma restores health.",
+      "caption": "SILVER: IT RESTORES HEALTH",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "SAME AROMA",
+          "lines": [
+            {
+              "text": "EFFECT: RESTORES HEALTH",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-shoots",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "TREES IN ITS NECK",
+      "narration": "Scan three, Ruby: each neck leaf hides a small tree shoot.",
+      "caption": "RUBY: A SHOOT IN EVERY LEAF",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "NECK LEAVES",
+          "lines": [
+            {
+              "text": "CURLED-UP LEAVES",
+              "tone": "ink"
+            },
+            {
+              "text": "TREE SHOOT INSIDE",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fight-is-back",
+      "durationSeconds": 5.3,
       "beat": "twist",
       "role": "twist",
       "shot": "impact",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "THE IMPORTANT DETAIL",
-      "headline": "SHOOTS, NOT FULL TREES",
-      "narration": "They sound like trees, but they’re only small shoots.",
-      "caption": "THE DETAIL SHRINKS THE SURPRISE",
+      "beatEverySeconds": 0.7,
+      "headline": "THE FIGHT IS BACK",
+      "narration": "Scarlet, years later: the scent still makes people want to fight.",
+      "caption": "SCARLET: STILL PICKS FIGHTS",
       "visual": "tradeoff",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "accent": "#C97445",
-      "facts": [
-        "SMALL SHOOTS",
-        "NOT FULLY GROWN"
-      ],
-      "primitive": {
-        "kind": "checklist",
-        "items": [
-          {
-            "label": "SMALL TREE SHOOT",
-            "met": true
-          },
-          {
-            "label": "FULL-GROWN TREE",
-            "met": false
-          }
-        ]
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "SCARLET",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "STILL MAKES YOU FIGHT",
+              "tone": "alert"
+            },
+            {
+              "text": "RESULTS: CONFLICTING",
+              "tone": "warn"
+            }
+          ]
+        }
       }
     },
     {
-      "id": "wild-necklace-verdict",
-      "durationSeconds": 3.8,
+      "id": "healer-or-trouble",
+      "durationSeconds": 4.5,
       "beat": "verdict",
       "role": "interaction",
       "shot": "interaction",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.72,
-      "eyebrow": "YOUR CALL",
-      "headline": "A COLLAR WITH TWO SURPRISES",
-      "narration": "Stranger for its shoots or its energizing scent?",
-      "caption": "HIDDEN GROWTH OR PEPPY FRAGRANCE?",
+      "beatEverySeconds": 0.7,
+      "headline": "HEALER OR TROUBLEMAKER?",
+      "narration": "The newest file just says energizing. Healer, or troublemaker?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
       "visual": "cta",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "accent": "#8DBF45",
-      "facts": [
-        "TREE SHOOTS",
-        "PEPPY FRAGRANCE"
-      ]
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "LEGENDS: Z-A",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "AROMA: ENERGIZING",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "ENERGIZER"
+        },
+        "next": "MEGANIUM"
+      }
     }
   ],
   "sources": [
@@ -245,12 +267,16 @@
       "url": "https://www.pokemon.com/us/pokedex/bayleef"
     },
     {
-      "label": "Bulbapedia — Bayleef",
-      "url": "https://bulbapedia.bulbagarden.net/wiki/Bayleef_(Pok%C3%A9mon)"
+      "label": "PokéAPI — Bayleef species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/153"
     },
     {
-      "label": "PokéAPI — Bayleef",
-      "url": "https://pokeapi.co/api/v2/pokemon-species/153"
+      "label": "PokéAPI — Bayleef (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/153"
+    },
+    {
+      "label": "Bulbapedia — Bayleef",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Bayleef_(Pok%C3%A9mon)"
     }
   ]
 }

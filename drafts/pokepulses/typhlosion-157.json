@@ -1,0 +1,204 @@
+{
+  "id": "typhlosion-157",
+  "title": "Typhlosion Guides Souls to the Afterlife",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Typhlosion reads like a pure fire attacker, until Legends: Arceus says its flames guide lost souls.",
+  "audiencePromise": "Three scans from different games, then the strangest job in the Pokédex.",
+  "openLoop": "What else do those flames do?",
+  "payoff": "It explodes, hides in heat haze, and in Hisui its flames guide lost souls to the afterlife.",
+  "targetEmotion": "awe",
+  "engagementQuestion": "Scariest starter, or the kindest?",
+  "subject": {
+    "name": "Typhlosion",
+    "category": "Volcano Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
+    "identifier": "#157"
+  },
+  "palette": {
+    "background": "#100907",
+    "surface": "#22130e",
+    "primary": "#ff7a2e",
+    "secondary": "#8f6bff",
+    "ink": "#fbeee6"
+  },
+  "monitor": {
+    "patient": "#157",
+    "claim": "JUST FIRE"
+  },
+  "voice": {
+    "instructions": "Measured clinician, then hushed for the afterlife line. Stress touches, explosions, hides and souls. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Typhlosion official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "fire-guides-ghosts",
+      "beat": "hook",
+      "headline": "THIS FIRE GUIDES GHOSTS",
+      "narration": "This fire guides ghosts.",
+      "caption": "THIS FIRE GUIDES GHOSTS",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-rage",
+      "beat": "scan",
+      "headline": "DON’T TOUCH IT ANGRY",
+      "narration": "Scan one, Gold: at peak rage, anything that touches it bursts into flame.",
+      "caption": "GOLD: RAGE = INSTANT FIRE",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "CORE TEMPERATURE",
+          "lines": [
+            {
+              "text": "RAGE: PEAK",
+              "tone": "alert"
+            },
+            {
+              "text": "TOUCH IT: FLAMES",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-explosions",
+      "beat": "scan",
+      "headline": "FUR THAT EXPLODES",
+      "narration": "Scan two, Silver: it rubs its blazing fur together to explode.",
+      "caption": "SILVER: A SECRET MOVE",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "SECRET MOVE",
+          "lines": [
+            {
+              "text": "RUBS BLAZING FUR",
+              "tone": "warn"
+            },
+            {
+              "text": "RESULT: EXPLOSIONS",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-haze",
+      "beat": "scan",
+      "headline": "HIDDEN IN HEAT",
+      "narration": "Scan three, Ruby: it hides behind its own shimmering heat haze.",
+      "caption": "RUBY: HIDES IN HEAT HAZE",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "VISIBILITY",
+          "lines": [],
+          "gauge": {
+            "left": "SEEN",
+            "right": "HIDDEN",
+            "to": 0.8
+          }
+        }
+      }
+    },
+    {
+      "id": "guides-the-dead",
+      "beat": "twist",
+      "headline": "IT GUIDES THE DEAD",
+      "narration": "Legends: Arceus says its flames guide lost souls to the afterlife.",
+      "caption": "NOT JUST FIRE. A GUIDE.",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "LEGENDS: ARCEUS",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "GUIDES LOST SOULS",
+              "tone": "alert"
+            },
+            {
+              "text": "DESTINATION: AFTERLIFE",
+              "tone": "cold"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scary-or-kind",
+      "beat": "verdict",
+      "headline": "SCARIEST OR KINDEST?",
+      "narration": "Explosions and afterlife duty. Scariest starter, or the kindest?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "SOUL GUIDE"
+        },
+        "readout": {
+          "stamp": "SCARLET",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "EXPLOSIONS: CONFIRMED",
+              "tone": "ink"
+            }
+          ]
+        },
+        "next": "TOTODILE"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Typhlosion",
+      "url": "https://www.pokemon.com/us/pokedex/typhlosion",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Typhlosion species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/157",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Typhlosion (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/157",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Typhlosion",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Typhlosion_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

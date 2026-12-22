@@ -14,18 +14,18 @@
       "body": "system"
     }
   },
-  "title": "Quilava's Back Means Trouble",
+  "title": "When Quilava Turns Its Back, Run",
   "direction": {
     "engineVersion": 2,
-    "storyPattern": "mystery",
+    "storyPattern": "vital-signs",
     "numberRelevant": false,
-    "premise": "Three Pokédex clues reveal that Quilava's backward pose intimidates foes and warns of an attack.",
-    "audiencePromise": "Watch Gold, Crystal, and Legends Arceus turn one strange pose into a clear battle warning.",
-    "openLoop": "Why does Quilava deliberately show you its back?",
-    "payoff": "Its back-flame pose is both intimidation and a warning that an attack is coming.",
+    "premise": "Quilava turning its back looks like a retreat, but the Pokédex says it is the start of an attack.",
+    "audiencePromise": "Three scans from different games read the most misleading pose in Johto.",
+    "openLoop": "Why is turning its back a warning?",
+    "payoff": "Its back carries the fire, its fur cannot burn, and turning away means the attack is coming.",
     "targetEmotion": "surprise",
-    "engagementQuestion": "Is it intimidation, or an attack warning?",
-    "targetSecondsBetweenVisualChanges": 0.68
+    "engagementQuestion": "Clever bluff, or just rude?",
+    "targetSecondsBetweenVisualChanges": 0.7
   },
   "subject": {
     "name": "Quilava",
@@ -33,31 +33,22 @@
     "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
     "identifier": "#156"
   },
-  "related": [
-    {
-      "name": "Typhlosion",
-      "relation": "evolves-to",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
-      "identifier": "#157"
-    },
-    {
-      "name": "Cyndaquil",
-      "relation": "evolves-from",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
-      "identifier": "#155"
-    }
-  ],
+  "related": [],
   "format": {
     "width": 1080,
     "height": 1920,
     "fps": 30
   },
   "palette": {
-    "background": "#121416",
-    "surface": "#24282A",
-    "primary": "#E85D32",
-    "secondary": "#F2B544",
-    "ink": "#F7F1E3"
+    "background": "#130a06",
+    "surface": "#26160d",
+    "primary": "#ffa64d",
+    "secondary": "#e84a2f",
+    "ink": "#fcefe2"
+  },
+  "monitor": {
+    "patient": "#156",
+    "claim": "RETREATING"
   },
   "audio": {
     "music": "generated/quilava-156-bed.wav",
@@ -79,7 +70,7 @@
       "provider": "openai",
       "model": "gpt-4o-mini-tts",
       "voice": "marin",
-      "instructions": "Speak like a knowledgeable fan sharing a surprising discovery. Keep the pace quick, warm, and suspenseful. Punch the words back, fire, and attack. Pause briefly before each reveal.",
+      "instructions": "Calm clinician turning urgent. Stress nonflammable, scorching, readies and coming. Pause before the final either-or question.",
       "speed": 1.12,
       "output": "generated/quilava-156-voice.wav"
     }
@@ -95,8 +86,8 @@
         "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
         "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
         "licenseStatus": "permission-required",
-        "publicReleaseApproved": true,
-        "notes": "No licence. Cleared for publication by a legal review (Amr Elsehemy (channel owner), 2026-09-30); see rights.artworkReview."
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
       }
     ],
     "artworkReview": {
@@ -107,120 +98,167 @@
   },
   "scenes": [
     {
-      "id": "the-backward-warning",
+      "id": "turned-its-back",
       "durationSeconds": 3.8,
       "beat": "hook",
       "role": "hook",
       "shot": "mystery",
       "subjectFocus": "hidden",
-      "beatEverySeconds": 0.68,
-      "eyebrow": "QUILAVA'S WARNING",
-      "headline": "ITS BACK MEANS TROUBLE",
-      "narration": "Quilava shows you its back before it attacks.",
-      "caption": "BACK TURNED. ATTACK NEXT.",
+      "beatEverySeconds": 0.7,
+      "headline": "IT TURNED ITS BACK. RUN.",
+      "narration": "It turned its back. Run.",
+      "caption": "IT TURNED ITS BACK. RUN.",
       "visual": "hook",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "accent": "#E85D32"
+      "vitals": {
+        "trace": "hook"
+      }
     },
     {
-      "id": "gold-warns-you",
-      "durationSeconds": 5.1,
-      "beat": "clue",
+      "id": "scan-fur",
+      "durationSeconds": 5.5,
+      "beat": "scan",
       "role": "evidence",
       "shot": "macro",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.68,
-      "eyebrow": "GOLD POKÉDEX",
-      "headline": "THE FIRE GIVES IT AWAY",
-      "narration": "Gold warns that the fire on its back means an attack.",
-      "caption": "BACK-FLAME ATTACK WARNING",
-      "visual": "gauntlet",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "accent": "#F2B544",
-      "facts": [
-        "GOLD",
-        "FIRE ON ITS BACK",
-        "ATTACK"
-      ]
-    },
-    {
-      "id": "crystal-shows-the-threat",
-      "durationSeconds": 5.5,
-      "beat": "escalation",
-      "role": "escalation",
-      "shot": "tracking",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.68,
-      "eyebrow": "CRYSTAL POKÉDEX",
-      "headline": "IT SHOWS OFF FIRST",
-      "narration": "Crystal says it turns away to show how fiercely its flames blaze.",
-      "caption": "A DISPLAY BEFORE BATTLE",
-      "visual": "advantage",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "accent": "#E85D32",
-      "facts": [
-        "CRYSTAL",
-        "BEFORE BATTLE",
-        "FLAMES BLAZE"
-      ]
-    },
-    {
-      "id": "fire-cannot-burn-it",
-      "durationSeconds": 4.7,
-      "beat": "reveal",
-      "role": "payoff",
-      "shot": "comparison",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.68,
-      "eyebrow": "LEGENDS ARCEUS",
-      "headline": "THE FUR HAS A SECRET",
-      "narration": "Then Legends Arceus says Quilava's fur cannot burn from flame.",
-      "caption": "ITS FUR RESISTS FLAME",
-      "visual": "race",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "accent": "#F2B544",
-      "facts": [
-        "LEGENDS ARCEUS",
-        "FUR",
-        "IMPERvious TO FLAME"
-      ]
+      "beatEverySeconds": 0.7,
+      "headline": "FIREPROOF FUR",
+      "narration": "Scan one, Silver: its fur is nonflammable. Fire just bounces off.",
+      "caption": "SILVER: CAN’T BE BURNED",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "FUR TEST",
+          "lines": [
+            {
+              "text": "NONFLAMMABLE FUR",
+              "tone": "good"
+            },
+            {
+              "text": "FIRE ATTACKS: NO EFFECT",
+              "tone": "good"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "two-meanings-one-pose",
-      "durationSeconds": 5.1,
-      "beat": "reveal",
-      "role": "payoff",
+      "id": "scan-dodge",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "DODGE AND SCORCH",
+      "narration": "Scan two, Ruby: it dodges attacks while scorching you with flames.",
+      "caption": "RUBY: NIMBLE AND HOT",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "MOBILITY",
+          "lines": [
+            {
+              "text": "SUPERHEATED AIR",
+              "tone": "alert"
+            },
+            {
+              "text": "DODGES WHILE BURNING",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-windup",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "THE FIRE WINDS UP",
+      "narration": "Scan three, Diamond: the fire grows as it readies to fight.",
+      "caption": "DIAMOND: HEAT = INTENT",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "HEAT LEVEL",
+          "lines": [],
+          "gauge": {
+            "left": "RESTING",
+            "right": "READY",
+            "to": 0.85
+          }
+        }
+      }
+    },
+    {
+      "id": "back-means-attack",
+      "durationSeconds": 4.8,
+      "beat": "twist",
+      "role": "twist",
       "shot": "impact",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.68,
-      "eyebrow": "THE TWO-PART REVEAL",
-      "headline": "ONE POSE. TWO WARNINGS.",
-      "narration": "So its backward pose means intimidation and a warning to attack.",
-      "caption": "INTIMIDATION + ATTACK WARNING",
+      "beatEverySeconds": 0.7,
+      "headline": "BACK TURNED = ATTACK",
+      "narration": "Gold’s warning: turning its back means the fire is coming.",
+      "caption": "NOT RUNNING. LOADING.",
       "visual": "tradeoff",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "accent": "#E85D32",
-      "facts": [
-        "INTIMIDATION",
-        "ATTACK WARNING",
-        "BACK FLAME"
-      ]
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "BACK TURNED",
+              "tone": "alert"
+            },
+            {
+              "text": "ATTACK INCOMING",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "your-verdict",
-      "durationSeconds": 3.8,
+      "id": "bluff-or-rude",
+      "durationSeconds": 5.2,
       "beat": "verdict",
       "role": "interaction",
       "shot": "interaction",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.68,
-      "eyebrow": "YOUR VERDICT",
-      "headline": "WHAT DOES THE BACK MEAN?",
-      "narration": "Is it intimidation, or an attack warning?",
-      "caption": "INTIMIDATION OR ATTACK WARNING?",
+      "beatEverySeconds": 0.7,
+      "headline": "CLEVER BLUFF OR RUDE?",
+      "narration": "Legends: Arceus agrees: take heed. Clever bluff, or just rude?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
       "visual": "cta",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
-      "accent": "#F2B544"
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "LEGENDS: ARCEUS",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "TAKE HEED",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "FAKE RETREAT"
+        },
+        "next": "TYPHLOSION"
+      }
     }
   ],
   "sources": [
@@ -229,12 +267,16 @@
       "url": "https://www.pokemon.com/us/pokedex/quilava"
     },
     {
-      "label": "Bulbapedia — Quilava",
-      "url": "https://bulbapedia.bulbagarden.net/wiki/Quilava_(Pok%C3%A9mon)"
+      "label": "PokéAPI — Quilava species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/156"
     },
     {
-      "label": "PokéAPI — Quilava",
-      "url": "https://pokeapi.co/api/v2/pokemon-species/156"
+      "label": "PokéAPI — Quilava (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/156"
+    },
+    {
+      "label": "Bulbapedia — Quilava",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Quilava_(Pok%C3%A9mon)"
     }
   ]
 }
