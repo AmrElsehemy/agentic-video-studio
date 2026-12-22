@@ -15,7 +15,7 @@
 //   --no-strips             skip the scene-change strips (CI: nothing map-related changed)
 // Writes out/visual-review/index.html (open it, or publish it for review) and
 // exits non-zero when a strict show changed.
-import './lib/ci-errors.mjs';
+import {tolerateRejection} from './lib/ci-errors.mjs';
 import {spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -24,6 +24,10 @@ import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {episodeIds, findManifest, repoRoot as root, resolveEpisodeId} from './catalog.mjs';
 import {renderDifference} from './lib/render-check.mjs';
 import {episodeOutPathOrLegacy} from './lib/out.mjs';
+
+// A Chrome tab that died mid-strip can reject once more as Remotion closes it ("Target closed"),
+// after the episode's own try/catch has reported it: that late rejection mustn't end the review.
+tolerateRejection((error) => /Target closed|Session closed|Protocol error \(Target\.closeTarget\)/.test(String(error?.message ?? error)));
 
 const args = process.argv.slice(2);
 const option = (name) => args.find((arg) => arg.startsWith(`--${name}=`))?.slice(name.length + 3);
