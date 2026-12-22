@@ -15,6 +15,7 @@
 //   --no-strips             skip the scene-change strips (CI: nothing map-related changed)
 // Writes out/visual-review/index.html (open it, or publish it for review) and
 // exits non-zero when a strict show changed.
+import './lib/ci-errors.mjs';
 import {spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';

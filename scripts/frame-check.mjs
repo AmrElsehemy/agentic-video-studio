@@ -5,6 +5,7 @@
 // Usage: npm run frames -- <episode-id> [<episode-id> ...] [--voice=none] [--caption-preview]
 //   --caption-preview   word captions estimated from the text, for shows that caption word by word, when there is no narration
 // Then: npm run sheet -- <id> --frames; npm run critic:video -- <id> --frames
+import './lib/ci-errors.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
