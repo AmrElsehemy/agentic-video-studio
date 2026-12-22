@@ -96,7 +96,12 @@ export const vitalsProblems = (draft, research) => {
   const problems = [];
   if (!draft.monitor) problems.push('A vital-signs episode needs monitor {patient, claim}.');
   const games = new Set((research.pokedexEntries ?? []).map((entry) => gameKey(entry.game)));
-  const scans = draft.scenes.filter((scene) => scene.beat === 'scan' || (!scene.beat && scene.vitals?.readout && scene.vitals.trace !== 'alarm' && scene !== draft.scenes.at(-1)));
+  for (const scene of draft.scenes) if (!scene.vitals) problems.push(`scene "${scene.id}" has no vitals; every scene of a vital-signs episode needs them.`);
+  // Scans by beat, or for an untagged draft the scenes between the hook and the twist.
+  const tagged = draft.scenes.filter((scene) => scene.beat === 'scan');
+  const scans = tagged.length ? tagged : draft.scenes.slice(1, -2);
+  if (scans.length !== 3) problems.push(`A vital-signs episode needs exactly 3 scans; this one has ${scans.length}.`);
+  for (const scene of scans) if (!scene.vitals?.readout?.stamp) problems.push(`scan "${scene.id}" has no readout stamp; each scan cites its source in vitals.readout.stamp.`);
   const cited = [];
   for (const scene of draft.scenes) {
     const stamp = scene.vitals?.readout?.stamp;

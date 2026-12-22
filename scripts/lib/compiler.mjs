@@ -157,6 +157,8 @@ export const compileEpisode = (rawDraft, {showId, show = loadShow(showId), geo})
   // Vital Signs: vitals only mean something on a monitor episode.
   const vitalScenes = draft.scenes.filter((scene) => scene.vitals).map((scene) => scene.id);
   if (vitalScenes.length && !draft.monitor) throw new Error(`${episodeId} gives scenes vitals (${vitalScenes.join(', ')}) but no monitor; add monitor {patient, claim} at the top of the draft.`);
+  const bareScenes = draft.monitor ? draft.scenes.filter((scene) => !scene.vitals).map((scene) => scene.id) : [];
+  if (bareScenes.length) throw new Error(`${episodeId} is a monitor episode, so every scene needs vitals; these have none: ${bareScenes.join(', ')}.`);
   if (draft.monitor && !draft.subject.artworkUrl) throw new Error(`${episodeId} is a monitor episode, which draws the subject's artwork in every scene, but the subject has none.`);
 
   const plan = planScenes(archetype, draft.scenes);

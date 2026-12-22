@@ -67,6 +67,12 @@ describe('Vital Signs episodes', () => {
     assert.throws(() => compileEpisode(withoutMonitor, {showId: 'pokepulses'}), /no monitor/);
   });
 
+  it('need vitals on every scene once there is a monitor', () => {
+    const draft = structuredClone(pilot);
+    delete draft.scenes[2].vitals;
+    assert.throws(() => compileEpisode(draft, {showId: 'pokepulses'}), /every scene needs vitals.*scan-rain/);
+  });
+
   it('stay unreleased until the owner approves the pilot', () => {
     assert.equal(pilot.rights.publicReleaseApproved, false);
   });
@@ -87,5 +93,15 @@ describe('Vital Signs writer checks', () => {
     const problems = vitalsProblems(draft, research as never);
     assert.ok(problems.some((problem: string) => /CRYSTAL/.test(problem)));
     assert.ok(problems.some((problem: string) => /different source/.test(problem)));
+  });
+
+  it('catch a scan with no readout, so the three-source rule cannot be skipped', async () => {
+    const {vitalsProblems} = await import('../scripts/lib/writer.mjs');
+    const draft = structuredClone(pilot);
+    delete draft.scenes[1].vitals.readout;
+    delete draft.scenes[3].vitals;
+    const problems = vitalsProblems(draft, research as never);
+    assert.ok(problems.some((problem: string) => /scan "scan-composition" has no readout stamp/.test(problem)));
+    assert.ok(problems.some((problem: string) => /scene "scan-winter" has no vitals/.test(problem)));
   });
 });
