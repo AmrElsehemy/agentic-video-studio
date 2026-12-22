@@ -194,10 +194,12 @@ const Gauge: React.FC<{gauge: NonNullable<ReadoutData['gauge']>; seconds: number
 /** A rubber stamp landing across the artwork with a small overshoot. */
 const Stamp: React.FC<{stamp: {small: string; big: string}; seconds: number}> = ({stamp, seconds}) => {
   if (seconds < 0) return null;
-  // Lands over about a third of a second with a small overshoot, so no single frame pops.
+  // Drops in over about a third of a second with a small overshoot, so no single frame pops. It moves
+  // rather than scales: Chrome reuses a scaled layer's earlier raster resolution, so a stamp caught
+  // mid-scale rendered differently depending on which frame came before it (render check, #155).
   const land = interpolate(seconds, [0, .4], [0, 1], {...clamp, easing: (x) => 1 + 1.7 * (x - 1) ** 3 + .7 * (x - 1) ** 2});
   return <div style={{position: 'absolute', left: 0, right: 0, top: 600, display: 'flex', justifyContent: 'center', zIndex: 22, opacity: interpolate(seconds, [0, .3], [0, 1], clamp)}}>
-    <div style={{transform: `rotate(-8deg) scale(${1.25 - .25 * land})`, padding: '14px 46px', borderRadius: 18, border: `10px solid ${ALERT}`, background: 'rgba(24,8,8,.85)', color: ALERT, textAlign: 'center'}}>
+    <div style={{transform: `translateY(${Math.round(-70 * (1 - land))}px) rotate(-8deg)`, padding: '14px 46px', borderRadius: 18, border: `10px solid ${ALERT}`, background: 'rgba(24,8,8,.85)', color: ALERT, textAlign: 'center'}}>
       <div style={{fontFamily: displayFont, fontSize: 46, letterSpacing: 6}}>{stamp.small}</div>
       <div style={{fontFamily: displayFont, fontSize: 112, lineHeight: .9}}>{stamp.big}</div>
     </div>
