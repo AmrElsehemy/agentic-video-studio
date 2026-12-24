@@ -1,0 +1,204 @@
+{
+  "id": "hoothoot-163",
+  "title": "Hoothoot Is a Clock With Feathers",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Hoothoot looks like a small owl, but the Pokédex describes a living clock that senses the earth turning.",
+  "audiencePromise": "Three scans from different games test the most punctual bird in Johto.",
+  "openLoop": "Why would anyone use an owl as a clock?",
+  "payoff": "It keeps perfect time, senses the earth’s rotation, and people once treated it as a messenger of time.",
+  "targetEmotion": "curiosity",
+  "engagementQuestion": "Genius bird, or fancy alarm?",
+  "subject": {
+    "name": "Hoothoot",
+    "category": "Owl Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
+    "identifier": "#163"
+  },
+  "palette": {
+    "background": "#0d0a14",
+    "surface": "#1b1528",
+    "primary": "#c9a46b",
+    "secondary": "#9b7bff",
+    "ink": "#f4efe6"
+  },
+  "monitor": {
+    "patient": "#163",
+    "claim": "OWL"
+  },
+  "voice": {
+    "instructions": "Precise clinician who speaks in an even rhythm. Stress foot, time, rotation and divine. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Hoothoot official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "owl-is-a-clock",
+      "beat": "hook",
+      "headline": "THIS OWL IS A CLOCK",
+      "narration": "This owl is a clock.",
+      "caption": "THIS OWL IS A CLOCK",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-stance",
+      "beat": "scan",
+      "headline": "ONE FOOT, ALWAYS",
+      "narration": "Scan one, Gold: always on one foot, switched too fast to see.",
+      "caption": "GOLD: INVISIBLE FOOT SWAP",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "STANCE",
+          "lines": [
+            {
+              "text": "ONE FOOT ONLY",
+              "tone": "ink"
+            },
+            {
+              "text": "SWAP: TOO FAST TO SEE",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-rhythm",
+      "beat": "scan",
+      "headline": "A PERFECT METRONOME",
+      "narration": "Scan two, Silver: a perfect sense of time. Its head tilts on beat.",
+      "caption": "SILVER: TILTS IN TIME",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "RHYTHM",
+          "lines": [
+            {
+              "text": "SENSE OF TIME: PERFECT",
+              "tone": "good"
+            },
+            {
+              "text": "HEAD TILT: ON BEAT",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-rotation",
+      "beat": "scan",
+      "headline": "IT FEELS THE EARTH SPIN",
+      "narration": "Scan three, Ruby: an organ inside it tracks the earth’s rotation.",
+      "caption": "RUBY: A BUILT-IN GLOBE",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "INTERNAL ORGAN",
+          "lines": [
+            {
+              "text": "TRACKS EARTH’S ROTATION",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "divine-messenger",
+      "beat": "twist",
+      "headline": "A DIVINE MESSENGER",
+      "narration": "Ultra Moon: people once called it a divine messenger of time.",
+      "caption": "OWL? NO. A SACRED CLOCK.",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "ULTRA MOON",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "DIVINE MESSENGER",
+              "tone": "alert"
+            },
+            {
+              "text": "JOB: TELLING TIME",
+              "tone": "ink"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "genius-or-alarm",
+      "beat": "verdict",
+      "headline": "GENIUS OR FANCY ALARM?",
+      "narration": "Some trainers use it as a clock. Genius bird, or fancy alarm?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "LIVING CLOCK"
+        },
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "USED AS CLOCKS",
+              "tone": "ink"
+            }
+          ]
+        },
+        "next": "NOCTOWL"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Hoothoot",
+      "url": "https://www.pokemon.com/us/pokedex/hoothoot",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Hoothoot species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/163",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Hoothoot (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/163",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Hoothoot",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hoothoot_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

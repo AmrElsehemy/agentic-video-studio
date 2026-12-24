@@ -154,6 +154,13 @@ export const compileEpisode = (rawDraft, {showId, show = loadShow(showId), geo})
 
   const diagram = compileDiagram(draft);
 
+  // Vital Signs: vitals only mean something on a monitor episode.
+  const vitalScenes = draft.scenes.filter((scene) => scene.vitals).map((scene) => scene.id);
+  if (vitalScenes.length && !draft.monitor) throw new Error(`${episodeId} gives scenes vitals (${vitalScenes.join(', ')}) but no monitor; add monitor {patient, claim} at the top of the draft.`);
+  const bareScenes = draft.monitor ? draft.scenes.filter((scene) => !scene.vitals).map((scene) => scene.id) : [];
+  if (bareScenes.length) throw new Error(`${episodeId} is a monitor episode, so every scene needs vitals; these have none: ${bareScenes.join(', ')}.`);
+  if (draft.monitor && !draft.subject.artworkUrl) throw new Error(`${episodeId} is a monitor episode, which draws the subject's artwork in every scene, but the subject has none.`);
+
   const plan = planScenes(archetype, draft.scenes);
   const scenes = draft.scenes.map((scene, index) => {
     const {beat, role, shot, visual, subjectFocus, maxSeconds} = plan[index];
@@ -177,6 +184,7 @@ export const compileEpisode = (rawDraft, {showId, show = loadShow(showId), geo})
       ...(scene.facts ? {facts: cleanFacts(scene.facts)} : {}),
       ...(scene.primitive ? {primitive: scene.primitive} : {}),
       ...(scene.transition ? {transition: scene.transition} : {}),
+      ...(scene.vitals ? {vitals: scene.vitals} : {}),
     };
   });
 
@@ -220,6 +228,7 @@ export const compileEpisode = (rawDraft, {showId, show = loadShow(showId), geo})
     ...(fineCoast ? {coast: 'fine'} : {}),
     ...(diagram ? {diagram} : {}),
     ...(draft.twinOf ? {twinOf: draft.twinOf} : {}),
+    ...(draft.monitor ? {monitor: draft.monitor} : {}),
     audio: {
       music: `generated/${episodeId}-bed.wav`,
       musicVolume: draft.musicVolume ?? show.music.volume,

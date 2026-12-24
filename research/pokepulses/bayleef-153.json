@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "bayleef-153",
+  "number": 153,
+  "index": "#153",
+  "name": "Bayleef",
+  "slug": "bayleef",
+  "category": "Leaf Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Grass"
+  ],
+  "heightMeters": 1.2,
+  "weightKg": 15.8,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "The scent of spices comes from around its neck. Somehow, sniffing it makes you want to fight."
+    },
+    {
+      "game": "Silver",
+      "text": "A spicy aroma ema nates from around its neck. The aroma acts as a stimulant to re store health."
+    },
+    {
+      "game": "Crystal",
+      "text": "The scent that wafts from the leaves on its neck causes anyone who smells it to become energetic."
+    },
+    {
+      "game": "Ruby",
+      "text": "BAYLEEF’s neck is ringed by curled-up leaves. Inside each tubular leaf is a small shoot of a tree. The fragrance of this shoot makes people peppy."
+    },
+    {
+      "game": "Emerald",
+      "text": "A BAYLEEF’s neck is ringed by curled-up leaves. Inside each leaf is a small tree shoot. The fragrance of this shoot makes people peppy."
+    },
+    {
+      "game": "Firered",
+      "text": "A spicy aroma emanates from around its neck. The aroma acts as a stimulant to restore health."
+    },
+    {
+      "game": "Diamond",
+      "text": "The buds that ring its neck give off a spicy aroma that perks people up."
+    },
+    {
+      "game": "Scarlet",
+      "text": "The spicy scent that wafts from around Bayleef’s neck somehow makes those who smell it want to fight."
+    },
+    {
+      "game": "Legends Za",
+      "text": "The spicy aroma emanating from around its neck has an energizing effect."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Chikorita",
+      "index": "#152",
+      "stage": 1,
+      "types": [
+        "Grass"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
+      "isSubject": false
+    },
+    {
+      "name": "Bayleef",
+      "index": "#153",
+      "stage": 2,
+      "evolvesFrom": "Chikorita",
+      "method": "Level Up, level 16",
+      "types": [
+        "Grass"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
+      "isSubject": true
+    },
+    {
+      "name": "Meganium",
+      "index": "#154",
+      "stage": 3,
+      "evolvesFrom": "Bayleef",
+      "method": "Level Up, level 32",
+      "types": [
+        "Grass"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
+      "isSubject": false
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Bayleef",
+      "url": "https://www.pokemon.com/us/pokedex/bayleef",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Bayleef",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Bayleef_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Bayleef",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/153",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

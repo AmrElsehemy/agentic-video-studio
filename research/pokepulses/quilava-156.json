@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "quilava-156",
+  "number": 156,
+  "index": "#156",
+  "name": "Quilava",
+  "slug": "quilava",
+  "category": "Volcano Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Fire"
+  ],
+  "heightMeters": 0.9,
+  "weightKg": 19,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "Be careful if it turns its back during battle. It means that it will attack with the fire on its back."
+    },
+    {
+      "game": "Silver",
+      "text": "This POKéMON is fully covered by nonflammable fur. It can withstand any kind of fire attack."
+    },
+    {
+      "game": "Crystal",
+      "text": "Before battle, it turns its back on its opponent to demonstrate how ferociously its fire blazes."
+    },
+    {
+      "game": "Ruby",
+      "text": "QUILAVA keeps its foes at bay with the intensity of its flames and gusts of superheated air. This POKéMON applies its outstanding nimbleness to dodge attacks even while scorching the foe with flames."
+    },
+    {
+      "game": "Emerald",
+      "text": "It intimidates foes with intense gusts of flames and superheated air. Its quick nimbleness lets it dodge attacks even while scorching an enemy."
+    },
+    {
+      "game": "Diamond",
+      "text": "It intimidates foes with the heat of its flames. The fire burns more strongly when it readies to fight."
+    },
+    {
+      "game": "Brilliant Diamond",
+      "text": "It intimidates foes with the heat of its flames. The fire burns stronger as it prepares to fight."
+    },
+    {
+      "game": "Legends Arceus",
+      "text": "This creature’s fur is most mysterious—it is wholly impervious to the burning touch of flame. Should Quilava turn its back to you, take heed! Such a posture indicates a forthcoming attack."
+    },
+    {
+      "game": "Violet",
+      "text": "The fur covering this Pokémon’s body never burns, no matter what. It can shrug off any kind of fire attack."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Cyndaquil",
+      "index": "#155",
+      "stage": 1,
+      "types": [
+        "Fire"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+      "isSubject": false
+    },
+    {
+      "name": "Quilava",
+      "index": "#156",
+      "stage": 2,
+      "evolvesFrom": "Cyndaquil",
+      "method": "Level Up, level 14",
+      "types": [
+        "Fire"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
+      "isSubject": true
+    },
+    {
+      "name": "Typhlosion",
+      "index": "#157",
+      "stage": 3,
+      "evolvesFrom": "Quilava",
+      "method": "Level Up, level 36",
+      "types": [
+        "Fire"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
+      "isSubject": false
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Quilava",
+      "url": "https://www.pokemon.com/us/pokedex/quilava",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Quilava",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Quilava_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Quilava",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/156",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

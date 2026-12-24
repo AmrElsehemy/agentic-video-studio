@@ -1,0 +1,204 @@
+{
+  "id": "quilava-156",
+  "title": "When Quilava Turns Its Back, Run",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Quilava turning its back looks like a retreat, but the Pokédex says it is the start of an attack.",
+  "audiencePromise": "Three scans from different games read the most misleading pose in Johto.",
+  "openLoop": "Why is turning its back a warning?",
+  "payoff": "Its back carries the fire, its fur cannot burn, and turning away means the attack is coming.",
+  "targetEmotion": "surprise",
+  "engagementQuestion": "Clever bluff, or just rude?",
+  "subject": {
+    "name": "Quilava",
+    "category": "Volcano Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
+    "identifier": "#156"
+  },
+  "palette": {
+    "background": "#130a06",
+    "surface": "#26160d",
+    "primary": "#ffa64d",
+    "secondary": "#e84a2f",
+    "ink": "#fcefe2"
+  },
+  "monitor": {
+    "patient": "#156",
+    "claim": "RETREATING"
+  },
+  "voice": {
+    "instructions": "Calm clinician turning urgent. Stress nonflammable, scorching, readies and coming. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Quilava official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "turned-its-back",
+      "beat": "hook",
+      "headline": "IT TURNED ITS BACK. RUN.",
+      "narration": "It turned its back. Run.",
+      "caption": "IT TURNED ITS BACK. RUN.",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-fur",
+      "beat": "scan",
+      "headline": "FIREPROOF FUR",
+      "narration": "Scan one, Silver: its fur is nonflammable. Fire just bounces off.",
+      "caption": "SILVER: CAN’T BE BURNED",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "FUR TEST",
+          "lines": [
+            {
+              "text": "NONFLAMMABLE FUR",
+              "tone": "good"
+            },
+            {
+              "text": "FIRE ATTACKS: NO EFFECT",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-dodge",
+      "beat": "scan",
+      "headline": "DODGE AND SCORCH",
+      "narration": "Scan two, Ruby: it dodges attacks while scorching you with flames.",
+      "caption": "RUBY: NIMBLE AND HOT",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "MOBILITY",
+          "lines": [
+            {
+              "text": "SUPERHEATED AIR",
+              "tone": "alert"
+            },
+            {
+              "text": "DODGES WHILE BURNING",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-windup",
+      "beat": "scan",
+      "headline": "THE FIRE WINDS UP",
+      "narration": "Scan three, Diamond: the fire grows as it readies to fight.",
+      "caption": "DIAMOND: HEAT = INTENT",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "HEAT LEVEL",
+          "lines": [],
+          "gauge": {
+            "left": "RESTING",
+            "right": "READY",
+            "to": 0.85
+          }
+        }
+      }
+    },
+    {
+      "id": "back-means-attack",
+      "beat": "twist",
+      "headline": "BACK TURNED = ATTACK",
+      "narration": "Gold’s warning: turning its back means the fire is coming.",
+      "caption": "NOT RUNNING. LOADING.",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "BACK TURNED",
+              "tone": "alert"
+            },
+            {
+              "text": "ATTACK INCOMING",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bluff-or-rude",
+      "beat": "verdict",
+      "headline": "CLEVER BLUFF OR RUDE?",
+      "narration": "Legends: Arceus agrees: take heed. Clever bluff, or just rude?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "FAKE RETREAT"
+        },
+        "readout": {
+          "stamp": "LEGENDS: ARCEUS",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "TAKE HEED",
+              "tone": "ink"
+            }
+          ]
+        },
+        "next": "TYPHLOSION"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Quilava",
+      "url": "https://www.pokemon.com/us/pokedex/quilava",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Quilava species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/156",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Quilava (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/156",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Quilava",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Quilava_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

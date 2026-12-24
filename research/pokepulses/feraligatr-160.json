@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "feraligatr-160",
+  "number": 160,
+  "index": "#160",
+  "name": "Feraligatr",
+  "slug": "feraligatr",
+  "category": "Big Jaw Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Water"
+  ],
+  "heightMeters": 2.3,
+  "weightKg": 88.8,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "When it bites with its massive and powerful jaws, it shakes its head and savagely tears its victim up."
+    },
+    {
+      "game": "Silver",
+      "text": "It is hard for it to support its own weight out of water, so it gets down on all fours. But it moves fast."
+    },
+    {
+      "game": "Crystal",
+      "text": "Although it has a massive body, its powerful hind legs enable it to move quickly, even on the ground."
+    },
+    {
+      "game": "Ruby",
+      "text": "FERALIGATR intimidates its foes by opening its huge mouth. In battle, it will kick the ground hard with its thick and powerful hind legs to charge at the foe at an incredible speed."
+    },
+    {
+      "game": "Emerald",
+      "text": "It opens its huge mouth to intimidate enemies. In battle, it runs using its thick and powerful hind legs to charge the foe with incredible speed."
+    },
+    {
+      "game": "Leafgreen",
+      "text": "When it bites with its massive and powerful jaws, it shakes its head and savagely tears up its victim."
+    },
+    {
+      "game": "Diamond",
+      "text": "It usually moves slowly, but it goes at blinding speed when it attacks and bites prey."
+    },
+    {
+      "game": "Soulsilver",
+      "text": "It is hard for it to support its weight out of water, so it sometimes gets down on all fours. But it moves fast."
+    },
+    {
+      "game": "Violet",
+      "text": "Although it has a massive body, its powerful hind legs enable it to move quickly, even on land."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Totodile",
+      "index": "#158",
+      "stage": 1,
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+      "isSubject": false
+    },
+    {
+      "name": "Croconaw",
+      "index": "#159",
+      "stage": 2,
+      "evolvesFrom": "Totodile",
+      "method": "Level Up, level 18",
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
+      "isSubject": false
+    },
+    {
+      "name": "Feraligatr",
+      "index": "#160",
+      "stage": 3,
+      "evolvesFrom": "Croconaw",
+      "method": "Level Up, level 30",
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+      "isSubject": true
+    }
+  ],
+  "varieties": [
+    {
+      "name": "Feraligatr Mega",
+      "types": [
+        "Water",
+        "Dragon"
+      ],
+      "heightMeters": 2.3,
+      "weightKg": 108.8,
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10283.png"
+    }
+  ],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Feraligatr",
+      "url": "https://www.pokemon.com/us/pokedex/feraligatr",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Feraligatr",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Feraligatr_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Feraligatr",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/160",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

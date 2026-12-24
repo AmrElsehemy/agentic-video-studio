@@ -3,6 +3,7 @@ import {archSpecSchema} from './diagram-arch-schema.mjs';
 import {diagramSpecSchema} from './diagram-schema.mjs';
 import {archetypes} from './archetypes.mjs';
 import {primitiveSchema} from './primitive-schema.mjs';
+import {monitorSchema, vitalsSchema} from './vitals-schema.mjs';
 import {SCORE_NAMES} from './lib/score.mjs';
 import {fontsSchema, wordmarkSchema} from './show-schema.mjs';
 import {relatedSchema, subjectSchema, upgradeLegacySubject} from './subject-schema.mjs';
@@ -54,6 +55,8 @@ export const episodeDraftSchema = z.preprocess(upgradeLegacySubject, z.object({
   projection: z.enum(['auto', 'mercator', 'equal-earth', 'albers', 'azimuthal']).optional(),
   // The episode this one retells with a different palette, so the two can be compared (#92).
   twinOf: idSchema.optional(),
+  // Vital Signs (PokePulses Gen 2): every scene is drawn on a heart-rate monitor; scenes say what the trace and readouts do.
+  monitor: monitorSchema.optional(),
   musicVolume: z.number().min(0).max(1).optional(),
   voice: z.object({
     // An episode can be read by another provider than its show's (#102), e.g. to try ElevenLabs on new episodes.
@@ -75,6 +78,8 @@ export const episodeDraftSchema = z.preprocess(upgradeLegacySubject, z.object({
     primitive: primitiveSchema.optional(),
     // How the scene arrives: 'wipe', 'zoom' or 'flash' (default: the usual fade). Ignored on the first scene and across a continuing map.
     transition: z.enum(['wipe', 'zoom', 'flash']).optional(),
+    // The monitor's trace, readout, stamp and weather for this scene (only with `monitor`).
+    vitals: vitalsSchema.optional(),
   })).min(3).max(12),
   sources: sourcesSchema,
 }));

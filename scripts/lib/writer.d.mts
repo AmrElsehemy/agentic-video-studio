@@ -6,7 +6,7 @@ import type {VerificationReport} from './fact-verifier.mjs';
 import type {Angle} from './angles.mjs';
 import type {CreativeReview} from './creative-critic.mjs';
 
-type DraftScene = {id: string; beat?: string; eyebrow?: string; headline: string; narration: string; caption: string; facts?: string[]; accent?: string; artworkUrl: string; primitive?: import('../primitive-schema.mjs').Primitive};
+type DraftScene = {id: string; beat?: string; eyebrow?: string; headline: string; narration: string; caption: string; facts?: string[]; accent?: string; artworkUrl: string; primitive?: import('../primitive-schema.mjs').Primitive; vitals?: import('../vitals-schema.mjs').Vitals};
 export type Draft = {
   id: string;
   title: string;
@@ -23,6 +23,7 @@ export type Draft = {
   palette: Record<string, string>;
   voice: {voice?: string; speed?: number; instructions: string};
   rights: {releaseStatus: string; publicReleaseApproved: boolean; ownershipNotice: string; nonAffiliationNotice: string; artworkReview?: {reviewer: string; date: string; decision: string}; assets: {kind: string; sourceUrl: string; owner: string; licenseStatus: string; publicReleaseApproved: boolean; notes?: string}[]};
+  monitor?: import('../vitals-schema.mjs').Monitor;
   scenes: DraftScene[];
   sources: {label: string; url: string}[];
 };
@@ -33,6 +34,7 @@ export declare const showNotices: (showId: string) => {ownershipNotice: string; 
 export declare const artworkRights: (showId: string) => {asset: {licenseStatus: 'permission-required' | 'unverified'; publicReleaseApproved: boolean; notes: string}; review: {artworkReview?: {reviewer: string; date: string; decision: string}}};
 export declare const artworkChoices: (research: Research) => Map<string, {name: string; index: string; artworkUrl: string}>;
 export declare const researchNumbers: (research: Research) => Set<number>;
+export declare const vitalsProblems: (draft: Draft, research: Research) => string[];
 export declare const factCheck: (draft: Draft, research: Research) => string[];
 export declare const assembleDraft: (creative: unknown, research: Research, options?: {showId?: string}) => {draft: Draft; problems: string[]; showId: string};
 export declare const evaluateDraft: (draft: Draft, research: Research, options?: {showId?: string}) => {problems: string[]; manifest?: VideoManifest; audit?: EngagementAudit};

@@ -1,0 +1,204 @@
+{
+  "id": "croconaw-159",
+  "title": "Croconaw Never Runs Out of Teeth",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Croconaw keeps losing fangs, and the Pokédex says that is exactly how it wins.",
+  "audiencePromise": "Three scans from different games count the teeth and test the grip.",
+  "openLoop": "What happens when it runs out of fangs?",
+  "payoff": "It always has forty-eight fangs, they hook backward, and it spends them because new ones grow in fast.",
+  "targetEmotion": "surprise",
+  "engagementQuestion": "Scariest smile in Johto, or the best?",
+  "subject": {
+    "name": "Croconaw",
+    "category": "Big Jaw Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
+    "identifier": "#159"
+  },
+  "palette": {
+    "background": "#05111a",
+    "surface": "#0d2230",
+    "primary": "#3fc6e0",
+    "secondary": "#f2d04a",
+    "ink": "#e8f6fb"
+  },
+  "monitor": {
+    "patient": "#159",
+    "claim": "LOSING TEETH"
+  },
+  "voice": {
+    "instructions": "Matter-of-fact dentist reading a chart. Stress forty-eight, backward, let go and new ones. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Croconaw official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "never-runs-out",
+      "beat": "hook",
+      "headline": "TEETH THAT NEVER RUN OUT",
+      "narration": "It never runs out of teeth.",
+      "caption": "TEETH THAT NEVER RUN OUT",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-count",
+      "beat": "scan",
+      "headline": "ALWAYS 48 FANGS",
+      "narration": "Scan one, Gold: always forty-eight fangs. Lose one, it grows back.",
+      "caption": "GOLD: 48 FANGS, ALWAYS",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "DENTAL COUNT",
+          "lines": [
+            {
+              "text": "FANGS: 48",
+              "tone": "ink"
+            },
+            {
+              "text": "LOST FANG: REGROWS",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-hooks",
+      "beat": "scan",
+      "headline": "BUILT LIKE HOOKS",
+      "narration": "Scan two, Crystal: the fang tips slant backward. Prey can’t escape.",
+      "caption": "CRYSTAL: NO WAY OUT",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "FANG SHAPE",
+          "lines": [
+            {
+              "text": "TIPS SLANT BACKWARD",
+              "tone": "warn"
+            },
+            {
+              "text": "ESCAPE: NO HOPE",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-grip",
+      "beat": "scan",
+      "headline": "IT WILL NOT LET GO",
+      "narration": "Scan three, Ruby: once it clamps down, it absolutely won’t let go.",
+      "caption": "RUBY: LIKE BARBED FISHHOOKS",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "GRIP TEST",
+          "lines": [],
+          "gauge": {
+            "left": "LETS GO",
+            "right": "NEVER",
+            "to": 0.97
+          }
+        }
+      }
+    },
+    {
+      "id": "spends-its-teeth",
+      "beat": "twist",
+      "headline": "IT SPENDS ITS TEETH",
+      "narration": "Diamond: it holds on until its fangs break off. New ones grow in.",
+      "caption": "TEETH ARE AMMO",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "HOLDS UNTIL FANGS GO",
+              "tone": "alert"
+            },
+            {
+              "text": "NEW FANGS: QUICK",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scary-or-best-smile",
+      "beat": "verdict",
+      "headline": "SCARIEST OR BEST SMILE?",
+      "narration": "Endless fangs, endless grip. Scariest smile in Johto, or the best?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "INFINITE BITE"
+        },
+        "readout": {
+          "stamp": "VIOLET",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "FANGS KEEP GROWING BACK",
+              "tone": "good"
+            }
+          ]
+        },
+        "next": "FERALIGATR"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Croconaw",
+      "url": "https://www.pokemon.com/us/pokedex/croconaw",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Croconaw species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/159",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Croconaw (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/159",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Croconaw",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Croconaw_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

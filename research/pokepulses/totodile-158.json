@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "totodile-158",
+  "number": 158,
+  "index": "#158",
+  "name": "Totodile",
+  "slug": "totodile",
+  "category": "Big Jaw Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Water"
+  ],
+  "heightMeters": 0.6,
+  "weightKg": 9.5,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "Its well-developed jaws are powerful and capable of crushing anything. Even its trainer must be careful."
+    },
+    {
+      "game": "Silver",
+      "text": "It is small but rough and tough. It won't hesitate to take a bite out of anything that moves."
+    },
+    {
+      "game": "Crystal",
+      "text": "This rough critter chomps at any moving object it sees. Turning your back on it is not recommended."
+    },
+    {
+      "game": "Ruby",
+      "text": "Despite the smallness of its body, TOTODILE’s jaws are very powerful. While the POKéMON may think it is just playfully nipping, its bite has enough power to cause serious injury."
+    },
+    {
+      "game": "Emerald",
+      "text": "Despite its small body, TOTODILE’s jaws are very powerful. While it may think it is just playfully nipping, its bite has enough strength to cause serious injury."
+    },
+    {
+      "game": "Firered",
+      "text": "It is small but rough and tough. It won’t hesitate to take a bite out of anything that moves."
+    },
+    {
+      "game": "Diamond",
+      "text": "It has the habit of biting anything with its developed jaws. Even its Trainer needs to be careful."
+    },
+    {
+      "game": "Heartgold",
+      "text": "Its powerful, well-developed jaws are capable of crushing anything. Even its Trainer must be careful."
+    },
+    {
+      "game": "Brilliant Diamond",
+      "text": "It has a habit of biting everything with its well-developed jaws. Even its Trainer needs to be careful."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Totodile",
+      "index": "#158",
+      "stage": 1,
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+      "isSubject": true
+    },
+    {
+      "name": "Croconaw",
+      "index": "#159",
+      "stage": 2,
+      "evolvesFrom": "Totodile",
+      "method": "Level Up, level 18",
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
+      "isSubject": false
+    },
+    {
+      "name": "Feraligatr",
+      "index": "#160",
+      "stage": 3,
+      "evolvesFrom": "Croconaw",
+      "method": "Level Up, level 30",
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+      "isSubject": false
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Totodile",
+      "url": "https://www.pokemon.com/us/pokedex/totodile",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Totodile",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Totodile_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Totodile",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/158",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "furret-162",
+  "title": "Nobody Knows Where Furret’s Tail Begins",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Furret has short legs and a body with no clear end, and the Pokédex says that makes it almost impossible to catch.",
+  "audiencePromise": "Three scans from different games try to find where the tail starts.",
+  "openLoop": "Where does this tail begin?",
+  "payoff": "Nobody can tell where its tail begins, it lives in maze nests, and despite short legs it is a quick hunter.",
+  "targetEmotion": "curiosity",
+  "engagementQuestion": "Noodle, or ninja?",
+  "subject": {
+    "name": "Furret",
+    "category": "Long Body Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+    "identifier": "#162"
+  },
+  "palette": {
+    "background": "#120c08",
+    "surface": "#241811",
+    "primary": "#d9a066",
+    "secondary": "#8be0c4",
+    "ink": "#fbf2e8"
+  },
+  "monitor": {
+    "patient": "#162",
+    "claim": "SHORT LEGS"
+  },
+  "voice": {
+    "instructions": "Playful, puzzled clinician. Stress tail, maze, squirms and quick. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Furret official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "where-does-it-begin",
+      "beat": "hook",
+      "headline": "WHERE DOES IT BEGIN?",
+      "narration": "Where does this tail begin?",
+      "caption": "WHERE DOES IT BEGIN?",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-body",
+      "beat": "scan",
+      "headline": "NO KNOWN TAIL START",
+      "narration": "Scan one, Silver: there is no telling where its tail begins.",
+      "caption": "SILVER: ALL BODY",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "BODY MAP",
+          "lines": [
+            {
+              "text": "TAIL START: UNKNOWN",
+              "tone": "warn"
+            },
+            {
+              "text": "LEGS: SHORT",
+              "tone": "ink"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-nest",
+      "beat": "scan",
+      "headline": "IT LIVES IN A MAZE",
+      "narration": "Scan two, Crystal: the deeper its burrows go, the more mazelike.",
+      "caption": "CRYSTAL: MAZE NESTS",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "NEST LAYOUT",
+          "lines": [
+            {
+              "text": "NARROW BURROWS",
+              "tone": "ink"
+            },
+            {
+              "text": "DEEPER = MAZE",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-escape",
+      "beat": "scan",
+      "headline": "THE GREAT ESCAPE",
+      "narration": "Scan three, Ruby: under attack, it squirms through narrow spaces.",
+      "caption": "RUBY: SQUIRMS AWAY",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "ESCAPE TEST",
+          "lines": [],
+          "gauge": {
+            "left": "STUCK",
+            "right": "GONE",
+            "to": 0.92
+          }
+        }
+      }
+    },
+    {
+      "id": "short-legs-fast-hunt",
+      "beat": "twist",
+      "headline": "SHORT LEGS, FAST HUNT",
+      "narration": "FireRed: despite short legs, it’s quick at hunting Rattata.",
+      "caption": "HUNTS RATTATA. FAST.",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "FIRERED",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "LEGS: SHORT",
+              "tone": "ink"
+            },
+            {
+              "text": "HUNTING: QUICK",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "noodle-or-ninja",
+      "beat": "verdict",
+      "headline": "NOODLE OR NINJA?",
+      "narration": "Grab it and it slips right out. Noodle, or ninja?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "ALL TAIL"
+        },
+        "readout": {
+          "stamp": "VIOLET",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "SLIPS OUT OF YOUR ARMS",
+              "tone": "ink"
+            }
+          ]
+        },
+        "next": "HOOTHOOT"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Furret",
+      "url": "https://www.pokemon.com/us/pokedex/furret",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Furret species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/162",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Furret (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/162",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Furret",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Furret_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

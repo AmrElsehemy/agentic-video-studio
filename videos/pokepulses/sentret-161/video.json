@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 2,
+  "id": "sentret-161",
+  "show": {
+    "id": "pokepulses",
+    "name": "PokePulses",
+    "handle": "@PokePulses",
+    "wordmark": {
+      "lead": "POKE",
+      "accent": "PULSES"
+    },
+    "fonts": {
+      "display": "Bebas Neue",
+      "body": "system"
+    }
+  },
+  "title": "Sentret Is a Guard Who Can’t Sleep Alone",
+  "direction": {
+    "engineVersion": 2,
+    "storyPattern": "vital-signs",
+    "numberRelevant": false,
+    "premise": "Sentret stands guard for its pack, but the Pokédex says it is the most nervous Pokémon on the route.",
+    "audiencePromise": "Three scans from different games check the guard’s nerves.",
+    "openLoop": "How brave is the lookout, really?",
+    "payoff": "It stands on its tail to watch and screeches at danger, but alone it is too scared to sleep.",
+    "targetEmotion": "curiosity",
+    "engagementQuestion": "Brave, or bluffing?",
+    "targetSecondsBetweenVisualChanges": 0.7
+  },
+  "subject": {
+    "name": "Sentret",
+    "category": "Scout Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+    "identifier": "#161"
+  },
+  "related": [],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#120e08",
+    "surface": "#241c12",
+    "primary": "#e2a95c",
+    "secondary": "#6fb3ff",
+    "ink": "#fbf3e6"
+  },
+  "monitor": {
+    "patient": "#161",
+    "claim": "BRAVE LOOKOUT"
+  },
+  "audio": {
+    "music": "generated/sentret-161-bed.wav",
+    "musicVolume": 0.09,
+    "bed": {
+      "bpm": 126,
+      "notes": [
+        110,
+        130.81,
+        146.83,
+        164.81,
+        146.83,
+        130.81,
+        98,
+        130.81
+      ]
+    },
+    "voice": {
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "voice": "marin",
+      "instructions": "Kind clinician with a hint of sympathy. Stress tail, screeching, nervous and sleep. Pause before the final either-or question.",
+      "speed": 1.12,
+      "output": "generated/sentret-161-voice.wav"
+    }
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "assets": [
+      {
+        "kind": "Sentret official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ],
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    }
+  },
+  "scenes": [
+    {
+      "id": "guard-is-terrified",
+      "durationSeconds": 3.8,
+      "beat": "hook",
+      "role": "hook",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "THE GUARD IS TERRIFIED",
+      "narration": "The guard is terrified.",
+      "caption": "THE GUARD IS TERRIFIED",
+      "visual": "hook",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-lookout",
+      "durationSeconds": 6.2,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "macro",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "STANDING ON ITS TAIL",
+      "narration": "Scan one, Silver: it stands on its tail to see a long way.",
+      "caption": "SILVER: TAIL STILTS",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "LOOKOUT MODE",
+          "lines": [
+            {
+              "text": "STANDS ON ITS TAIL",
+              "tone": "ink"
+            },
+            {
+              "text": "SPOTS ENEMY: CRIES",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-alarm",
+      "durationSeconds": 5.3,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "A LIVING ALARM",
+      "narration": "Scan two, Crystal: at danger it screeches and slams its tail.",
+      "caption": "CRYSTAL: SCREECH AND SLAM",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "ALARM SYSTEM",
+          "lines": [
+            {
+              "text": "SCREECHES",
+              "tone": "alert"
+            },
+            {
+              "text": "TAIL HITS THE GROUND",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-nerves",
+      "durationSeconds": 4.5,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "NERVOUS BY NATURE",
+      "narration": "Scan three, Diamond: it has a very nervous nature.",
+      "caption": "DIAMOND: ALWAYS ON EDGE",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "TEMPERAMENT",
+          "lines": [],
+          "gauge": {
+            "left": "CALM",
+            "right": "NERVOUS",
+            "to": 0.9
+          }
+        }
+      }
+    },
+    {
+      "id": "too-scared-to-sleep",
+      "durationSeconds": 4.9,
+      "beat": "twist",
+      "role": "twist",
+      "shot": "impact",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "TOO SCARED TO SLEEP",
+      "narration": "Ruby: separated from its pack, it’s too afraid to sleep.",
+      "caption": "ALONE = SLEEPLESS",
+      "visual": "tradeoff",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "SLEEPS WITH A GUARD",
+              "tone": "ink"
+            },
+            {
+              "text": "ALONE: CAN’T SLEEP",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "brave-or-bluffing",
+      "durationSeconds": 5,
+      "beat": "verdict",
+      "role": "interaction",
+      "shot": "interaction",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "BRAVE OR BLUFFING?",
+      "narration": "It stands tall to look scary. Brave guard, or bluffing?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "visual": "cta",
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "VIOLET",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "STANDS TALL TO SCARE",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "ANXIOUS GUARD"
+        },
+        "next": "FURRET"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Sentret",
+      "url": "https://www.pokemon.com/us/pokedex/sentret"
+    },
+    {
+      "label": "PokéAPI — Sentret species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/161"
+    },
+    {
+      "label": "PokéAPI — Sentret (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/161"
+    },
+    {
+      "label": "Bulbapedia — Sentret",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sentret_(Pok%C3%A9mon)"
+    }
+  ]
+}

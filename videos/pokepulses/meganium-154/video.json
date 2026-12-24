@@ -14,18 +14,18 @@
       "body": "system"
     }
   },
-  "title": "Meganium Fights by Making Foes Too Calm",
+  "title": "Meganium's Breath Brings Back the Dead",
   "direction": {
     "engineVersion": 2,
-    "storyPattern": "mechanic",
+    "storyPattern": "vital-signs",
     "numberRelevant": false,
-    "premise": "Meganium battles by releasing more flower fragrance to blunt an opponent's fighting spirit.",
-    "audiencePromise": "See how Meganium turns calming flower fragrance into a battle strategy.",
-    "openLoop": "How can a soothing flower fragrance work in the middle of a battle?",
-    "payoff": "Meganium gives off more becalming scent to blunt the foe's fighting spirit.",
-    "targetEmotion": "surprise",
-    "engagementQuestion": "Would you call this strategy clever or annoying?",
-    "targetSecondsBetweenVisualChanges": 0.65
+    "premise": "Meganium looks like a big flower, but its scent ends fights and its breath revives dead plants.",
+    "audiencePromise": "Three scans from different games measure the calmest Pokémon in Johto.",
+    "openLoop": "What exactly can its breath bring back?",
+    "payoff": "Its breath revives dead grass and plants, and its scent blunts a foe’s will to fight.",
+    "targetEmotion": "awe",
+    "engagementQuestion": "Top healer, or overrated?",
+    "targetSecondsBetweenVisualChanges": 0.7
   },
   "subject": {
     "name": "Meganium",
@@ -33,37 +33,22 @@
     "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
     "identifier": "#154"
   },
-  "related": [
-    {
-      "name": "Bayleef",
-      "relation": "evolves-from",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
-      "identifier": "#153"
-    },
-    {
-      "name": "Chikorita",
-      "relation": "evolves-from",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
-      "identifier": "#152"
-    },
-    {
-      "name": "Meganium Mega",
-      "relation": "form",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10282.png",
-      "identifier": "#154"
-    }
-  ],
+  "related": [],
   "format": {
     "width": 1080,
     "height": 1920,
     "fps": 30
   },
   "palette": {
-    "background": "#101A18",
-    "surface": "#1D302A",
-    "primary": "#9BCB68",
-    "secondary": "#E9C95D",
-    "ink": "#F5F3DC"
+    "background": "#0b1210",
+    "surface": "#18271f",
+    "primary": "#8fe08a",
+    "secondary": "#f28fb4",
+    "ink": "#f2f8ee"
+  },
+  "monitor": {
+    "patient": "#154",
+    "claim": "FLOWER"
   },
   "audio": {
     "music": "generated/meganium-154-bed.wav",
@@ -85,7 +70,7 @@
       "provider": "openai",
       "model": "gpt-4o-mini-tts",
       "voice": "marin",
-      "instructions": "Speak warmly and quickly, with playful disbelief. Stress calm, more, and fighting spirit. Pause briefly before the final question.",
+      "instructions": "Soft, impressed clinician. Stress calms, refreshed, scent and revives. A small dry beat on only plants. Pause before the final either-or question.",
       "speed": 1.12,
       "output": "generated/meganium-154-voice.wav"
     }
@@ -101,8 +86,8 @@
         "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
         "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
         "licenseStatus": "permission-required",
-        "publicReleaseApproved": true,
-        "notes": "No licence. Cleared for publication by a legal review (Amr Elsehemy (channel owner), 2026-09-30); see rights.artworkReview."
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
       }
     ],
     "artworkReview": {
@@ -113,114 +98,163 @@
   },
   "scenes": [
     {
-      "id": "calm-battle-hook",
-      "durationSeconds": 4.2,
+      "id": "revives-the-dead",
+      "durationSeconds": 3.8,
       "beat": "hook",
       "role": "hook",
-      "shot": "impact",
-      "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "MEGANIUM'S BATTLE PLAN",
-      "headline": "TOO CALM TO FIGHT",
-      "narration": "Meganium fights by making foes too calm to fight.",
-      "caption": "CALMNESS AS A BATTLE STRATEGY",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "IT REVIVES THE DEAD",
+      "narration": "This flower revives the dead.",
+      "caption": "IT REVIVES THE DEAD",
       "visual": "hook",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "accent": "#E9C95D"
+      "vitals": {
+        "trace": "hook"
+      }
     },
     {
-      "id": "flower-aroma",
-      "durationSeconds": 4.7,
-      "beat": "evidence",
+      "id": "scan-calm",
+      "durationSeconds": 4.5,
+      "beat": "scan",
       "role": "evidence",
       "shot": "macro",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "THE FLOWER'S SECRET",
-      "headline": "CALMING AGGRESSIVE FEELINGS",
-      "narration": "Its flower aroma contains a substance that calms aggressive feelings.",
-      "caption": "ITS AROMA CALMS AGGRESSION",
+      "beatEverySeconds": 0.7,
+      "headline": "A SCENT THAT CALMS ANGER",
+      "narration": "Scan one, Gold: its petal aroma calms aggressive feelings.",
+      "caption": "GOLD: AGGRESSION DROPS",
       "visual": "gauntlet",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "accent": "#9BCB68",
-      "facts": [
-        "FLOWER AROMA",
-        "CALMS AGGRESSIVE FEELINGS"
-      ]
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "PETAL AROMA",
+          "lines": [
+            {
+              "text": "CALMS AGGRESSION",
+              "tone": "good"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "more-scent",
-      "durationSeconds": 4.3,
-      "beat": "escalation",
-      "role": "escalation",
-      "shot": "comparison",
-      "subjectFocus": "secondary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "WHEN BATTLE STARTS",
-      "headline": "MORE SCENT. LESS FIGHT.",
-      "narration": "In battle, Meganium gives off even more calming scent.",
-      "caption": "BATTLE MODE: MORE FRAGRANCE",
+      "id": "scan-refresh",
+      "durationSeconds": 4.9,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "LIKE A SUNNY FOREST",
+      "narration": "Scan two, Crystal: stand beside it and you feel refreshed.",
+      "caption": "CRYSTAL: INSTANT REFRESH",
       "visual": "advantage",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "accent": "#BDE58B",
-      "facts": [
-        "MORE CALMING SCENT"
-      ]
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "PROXIMITY",
+          "lines": [],
+          "gauge": {
+            "left": "TIRED",
+            "right": "REFRESHED",
+            "to": 0.88
+          }
+        }
+      }
     },
     {
-      "id": "fighting-spirit-blunted",
-      "durationSeconds": 3.8,
-      "beat": "payoff",
-      "role": "payoff",
+      "id": "scan-disarm",
+      "durationSeconds": 5.7,
+      "beat": "scan",
+      "role": "evidence",
       "shot": "tracking",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "THE EFFECT",
-      "headline": "THE FIGHTING SPIRIT DROPS",
-      "narration": "That extra fragrance blunts the foe’s fighting spirit.",
-      "caption": "FIGHTING SPIRIT: BLUNTED",
-      "visual": "race",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "accent": "#E9C95D",
-      "facts": [
-        "BLUNTS FIGHTING SPIRIT"
-      ]
+      "beatEverySeconds": 0.7,
+      "headline": "IT DISARMS WITH SMELL",
+      "narration": "Scan three, Ruby: in battle it gives off even more calming scent.",
+      "caption": "RUBY: FOES LOSE THE WILL",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "BATTLE RESPONSE",
+          "lines": [
+            {
+              "text": "MORE SCENT IN BATTLE",
+              "tone": "warn"
+            },
+            {
+              "text": "FOE: FIGHTING SPIRIT ↓",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "quiet-battle",
-      "durationSeconds": 5.1,
-      "beat": "payoff",
-      "role": "payoff",
+      "id": "dead-plants-only",
+      "durationSeconds": 5.3,
+      "beat": "twist",
+      "role": "twist",
       "shot": "impact",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "THE UNUSUAL PAYOFF",
-      "headline": "A BATTLE ENDS IN CALM",
-      "narration": "Its extra fragrance soothes emotions and blunts the foe's fighting spirit.",
-      "caption": "EXTRA SCENT, BLUNTED SPIRIT",
+      "beatEverySeconds": 0.7,
+      "headline": "DEAD PLANTS ONLY",
+      "narration": "Silver says its breath revives dead grass and plants. Only plants.",
+      "caption": "REVIVES: DEAD PLANTS",
       "visual": "tradeoff",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "accent": "#D7EEA4",
-      "facts": [
-        "SOOTHES EMOTIONS",
-        "BECALMING SCENT"
-      ]
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "BREATH REVIVES PLANTS",
+              "tone": "alert"
+            },
+            {
+              "text": "DEAD GRASS: HEALTHY",
+              "tone": "good"
+            }
+          ]
+        }
+      }
     },
     {
-      "id": "clever-or-annoying",
-      "durationSeconds": 3.8,
+      "id": "healer-or-overrated",
+      "durationSeconds": 5,
       "beat": "verdict",
       "role": "interaction",
       "shot": "interaction",
       "subjectFocus": "primary",
-      "beatEverySeconds": 0.65,
-      "eyebrow": "YOUR VERDICT",
-      "headline": "CLEVER OR ANNOYING?",
-      "narration": "Would you call this strategy clever or annoying?",
-      "caption": "CLEVER OR ANNOYING?",
+      "beatEverySeconds": 0.7,
+      "headline": "TOP HEALER OR OVERRATED?",
+      "narration": "It ends fights and fixes gardens. Top healer, or overrated?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
       "visual": "cta",
-      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
-      "accent": "#E9C95D"
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "SCARLET",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "SOOTHING LIKE A FOREST",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "GARDEN MEDIC"
+        },
+        "next": "CYNDAQUIL"
+      }
     }
   ],
   "sources": [
@@ -229,12 +263,16 @@
       "url": "https://www.pokemon.com/us/pokedex/meganium"
     },
     {
-      "label": "Bulbapedia — Meganium",
-      "url": "https://bulbapedia.bulbagarden.net/wiki/Meganium_(Pok%C3%A9mon)"
+      "label": "PokéAPI — Meganium species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/154"
     },
     {
-      "label": "PokéAPI — Meganium",
-      "url": "https://pokeapi.co/api/v2/pokemon-species/154"
+      "label": "PokéAPI — Meganium (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/154"
+    },
+    {
+      "label": "Bulbapedia — Meganium",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Meganium_(Pok%C3%A9mon)"
     }
   ]
 }

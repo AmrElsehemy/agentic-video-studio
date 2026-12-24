@@ -2,6 +2,7 @@
 // out/<show>/<id>/<id>-contact-sheet.png so a whole episode can be reviewed at a glance.
 // Run after `npm run video -- <id>`, or after `npm run frames -- <id>` with
 // --frames; uses the timing that render applied.
+import './lib/ci-errors.mjs';
 import {spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';

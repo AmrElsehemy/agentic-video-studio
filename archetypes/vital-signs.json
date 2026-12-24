@@ -1,0 +1,43 @@
+{
+  "description": "A patient file on a heart-rate monitor: one impossible claim, three scans from different sources, an alarm, a diagnosis.",
+  "defaultBeat": 0.7,
+  "beats": [
+    {
+      "id": "hook",
+      "role": "hook",
+      "minScenes": 1,
+      "maxScenes": 1,
+      "shots": ["mystery"],
+      "visuals": ["hook"],
+      "subjectFocus": ["hidden"],
+      "maxSeconds": 4.6
+    },
+    {
+      "id": "scan",
+      "role": "evidence",
+      "minScenes": 3,
+      "maxScenes": 3,
+      "shots": ["macro", "wide", "tracking"],
+      "visuals": ["gauntlet", "advantage", "gauntlet"],
+      "subjectFocus": ["primary"]
+    },
+    {
+      "id": "twist",
+      "role": "twist",
+      "minScenes": 1,
+      "maxScenes": 1,
+      "shots": ["impact"],
+      "visuals": ["tradeoff"],
+      "subjectFocus": ["primary"]
+    },
+    {
+      "id": "verdict",
+      "role": "interaction",
+      "minScenes": 1,
+      "maxScenes": 1,
+      "shots": ["interaction"],
+      "visuals": ["cta"],
+      "subjectFocus": ["primary"]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "noctowl-164",
+  "number": 164,
+  "index": "#164",
+  "name": "Noctowl",
+  "slug": "noctowl",
+  "category": "Owl Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "heightMeters": 1.6,
+  "weightKg": 40.8,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "Its eyes are specially adapted. They concentrate even faint light and enable it to see in the dark."
+    },
+    {
+      "game": "Silver",
+      "text": "When it needs to think, it rotates its head 180 de grees to sharpen its intellectual power."
+    },
+    {
+      "game": "Crystal",
+      "text": "Its extremely soft feathers make no sound in flight. It silently sneaks up on prey without being detected."
+    },
+    {
+      "game": "Ruby",
+      "text": "NOCTOWL never fails at catching prey in darkness. This POKéMON owes its success to its superior vision that allows it to see in minimal light, and to its soft, supple wings that make no sound in flight."
+    },
+    {
+      "game": "Emerald",
+      "text": "It unfailingly catches prey in darkness. NOCTOWL owe their success to superior vision that allows them to see in minimal light, and to their supple and silent wings."
+    },
+    {
+      "game": "Firered",
+      "text": "When it needs to think, it rotates its head 180 degrees to sharpen its intellectual power."
+    },
+    {
+      "game": "Diamond",
+      "text": "Its eyes are special. They can pick out objects as long as there is the tiniest amount of light."
+    },
+    {
+      "game": "Pearl",
+      "text": "If it flips its head upside down, it’s a sign that it is engaged in very complex thinking."
+    },
+    {
+      "game": "Platinum",
+      "text": "Its eyes are specially developed to enable it to see clearly even in murky darkness and minimal light."
+    },
+    {
+      "game": "Ultra Sun",
+      "text": "With eyes that can see in pitch-darkness, it never lets its prey escape. Some even call it “the emperor of dark nights.”"
+    },
+    {
+      "game": "Ultra Moon",
+      "text": "When it turns its head entirely upside down, you know it’s troubled by something. If you don’t leave it be, it will peck you."
+    },
+    {
+      "game": "Violet",
+      "text": "Its extremely soft wings make no sound in flight. It silently sneaks up on prey without being detected."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Hoothoot",
+      "index": "#163",
+      "stage": 1,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
+      "isSubject": false
+    },
+    {
+      "name": "Noctowl",
+      "index": "#164",
+      "stage": 2,
+      "evolvesFrom": "Hoothoot",
+      "method": "Level Up, level 20",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png",
+      "isSubject": true
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Noctowl",
+      "url": "https://www.pokemon.com/us/pokedex/noctowl",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Noctowl",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Noctowl_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Noctowl",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/164",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

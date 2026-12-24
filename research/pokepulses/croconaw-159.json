@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "croconaw-159",
+  "number": 159,
+  "index": "#159",
+  "name": "Croconaw",
+  "slug": "croconaw",
+  "category": "Big Jaw Pokémon",
+  "generation": "Generation II",
+  "isLegendary": false,
+  "isMythical": false,
+  "types": [
+    "Water"
+  ],
+  "heightMeters": 1.1,
+  "weightKg": 25,
+  "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
+  "pokedexEntries": [
+    {
+      "game": "Gold",
+      "text": "If it loses a fang, a new one grows back in its place. There are always 48 fangs lining its mouth."
+    },
+    {
+      "game": "Silver",
+      "text": "It opens its huge jaws wide when attacking. If it loses any fangs while biting, they grow back in."
+    },
+    {
+      "game": "Crystal",
+      "text": "The tips of its fangs are slanted backward. Once those fangs clamp down, the prey has no hope of escape."
+    },
+    {
+      "game": "Ruby",
+      "text": "Once CROCONAW has clamped its jaws on its foe, it will absolutely not let go. Because the tips of its fangs are forked back like barbed fishhooks, they become impossible to remove when they have sunk in."
+    },
+    {
+      "game": "Emerald",
+      "text": "Once its jaws clamp down on its foe, it will absolutely not let go. Because the tips of its fangs are forked back like fishhooks, they become irremovably embedded."
+    },
+    {
+      "game": "Diamond",
+      "text": "Once it bites down, it won’t let go until it loses its fangs. New fangs quickly grow into place."
+    },
+    {
+      "game": "Violet",
+      "text": "It opens its huge jaws wide to attack. If it loses fangs while biting, they’ll just keep on growing back, one after another."
+    }
+  ],
+  "evolutionChain": [
+    {
+      "name": "Totodile",
+      "index": "#158",
+      "stage": 1,
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+      "isSubject": false
+    },
+    {
+      "name": "Croconaw",
+      "index": "#159",
+      "stage": 2,
+      "evolvesFrom": "Totodile",
+      "method": "Level Up, level 18",
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
+      "isSubject": true
+    },
+    {
+      "name": "Feraligatr",
+      "index": "#160",
+      "stage": 3,
+      "evolvesFrom": "Croconaw",
+      "method": "Level Up, level 30",
+      "types": [
+        "Water"
+      ],
+      "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+      "isSubject": false
+    }
+  ],
+  "varieties": [],
+  "lore": [],
+  "tiers": {
+    "official": [
+      "name",
+      "index",
+      "number",
+      "category",
+      "generation",
+      "isLegendary",
+      "isMythical",
+      "types",
+      "heightMeters",
+      "weightKg",
+      "pokedexEntries",
+      "evolutionChain[].name",
+      "evolutionChain[].index",
+      "evolutionChain[].types",
+      "evolutionChain[].stage",
+      "varieties[].types",
+      "varieties[].heightMeters",
+      "varieties[].weightKg"
+    ],
+    "trusted_secondary": [
+      "evolutionChain[].method",
+      "evolutionChain[].evolvesFrom",
+      "varieties[].name"
+    ],
+    "community": [
+      "lore"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Croconaw",
+      "url": "https://www.pokemon.com/us/pokedex/croconaw",
+      "tier": "official"
+    },
+    {
+      "label": "Bulbapedia — Croconaw",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Croconaw_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Croconaw",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/159",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

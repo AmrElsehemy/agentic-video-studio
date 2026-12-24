@@ -1,0 +1,200 @@
+{
+  "id": "feraligatr-160",
+  "title": "Feraligatr Is Too Heavy to Stand, and Still Fast",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Feraligatr struggles to hold its own weight out of water, yet the Pokédex says it charges at incredible speed.",
+  "audiencePromise": "Three scans from different games weigh a giant that should be slow.",
+  "openLoop": "How does something too heavy to stand move that fast?",
+  "payoff": "Its hind legs make it quick on land, and it saves its blinding speed for the attack.",
+  "targetEmotion": "surprise",
+  "engagementQuestion": "Lazy, or lethal?",
+  "subject": {
+    "name": "Feraligatr",
+    "category": "Big Jaw Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+    "identifier": "#160"
+  },
+  "palette": {
+    "background": "#06101a",
+    "surface": "#0e1f2f",
+    "primary": "#3d8bff",
+    "secondary": "#e84a4a",
+    "ink": "#e9f2fb"
+  },
+  "monitor": {
+    "patient": "#160",
+    "claim": "TOO HEAVY"
+  },
+  "voice": {
+    "instructions": "Slow, heavy clinician who suddenly speeds up at the alarm. Stress weight, quick, tears and blinding. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Feraligatr official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "too-heavy-to-stand",
+      "beat": "hook",
+      "headline": "TOO HEAVY TO STAND",
+      "narration": "Too heavy to stand. Still fast.",
+      "caption": "TOO HEAVY TO STAND",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-load",
+      "beat": "scan",
+      "headline": "DOWN ON ALL FOURS",
+      "narration": "Scan one, Silver: out of water, it can barely hold its weight.",
+      "caption": "SILVER: TOO HEAVY ON LAND",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "LOAD TEST",
+          "lines": [
+            {
+              "text": "OUT OF WATER: STRAINED",
+              "tone": "warn"
+            },
+            {
+              "text": "POSTURE: ALL FOURS",
+              "tone": "ink"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-legs",
+      "beat": "scan",
+      "headline": "LEGS THAT CHEAT",
+      "narration": "Scan two, Crystal: powerful hind legs keep it quick on the ground.",
+      "caption": "CRYSTAL: QUICK ON LAND",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "HIND LEGS",
+          "lines": [],
+          "gauge": {
+            "left": "SLOW",
+            "right": "QUICK",
+            "to": 0.9
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-bite",
+      "beat": "scan",
+      "headline": "BITE AND SHAKE",
+      "narration": "Scan three, Gold: it bites, shakes its head, and tears.",
+      "caption": "GOLD: SAVAGE BITES",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "BITE STYLE",
+          "lines": [
+            {
+              "text": "BITES, THEN SHAKES",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "slow-until-not",
+      "beat": "twist",
+      "headline": "SLOW UNTIL IT ISN’T",
+      "narration": "Diamond: it usually moves slowly, then attacks at blinding speed.",
+      "caption": "SLOW. THEN NOT.",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "DIAMOND",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "USUALLY: SLOW",
+              "tone": "cold"
+            },
+            {
+              "text": "ATTACK: BLINDING SPEED",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lazy-or-lethal",
+      "beat": "verdict",
+      "headline": "LAZY OR LETHAL?",
+      "narration": "Can’t carry itself, yet it charges you. Lazy, or lethal?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "AMBUSHER"
+        },
+        "readout": {
+          "stamp": "RUBY",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "CHARGE: INCREDIBLE",
+              "tone": "ink"
+            }
+          ]
+        },
+        "next": "SENTRET"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Feraligatr",
+      "url": "https://www.pokemon.com/us/pokedex/feraligatr",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Feraligatr species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/160",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Feraligatr (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/160",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Feraligatr",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Feraligatr_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

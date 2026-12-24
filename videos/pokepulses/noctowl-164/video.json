@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 2,
+  "id": "noctowl-164",
+  "show": {
+    "id": "pokepulses",
+    "name": "PokePulses",
+    "handle": "@PokePulses",
+    "wordmark": {
+      "lead": "POKE",
+      "accent": "PULSES"
+    },
+    "fonts": {
+      "display": "Bebas Neue",
+      "body": "system"
+    }
+  },
+  "title": "You’ll Never Hear Noctowl Coming",
+  "direction": {
+    "engineVersion": 2,
+    "storyPattern": "vital-signs",
+    "numberRelevant": false,
+    "premise": "Noctowl looks like a wise old owl, but the Pokédex reads like the file on a silent night hunter.",
+    "audiencePromise": "Three scans from different games test its eyes, wings and head.",
+    "openLoop": "What is it thinking about when it flips its head?",
+    "payoff": "It sees in near darkness, flies without a sound, and turns its head upside down when it is troubled.",
+    "targetEmotion": "surprise",
+    "engagementQuestion": "Thinker, or hunter?",
+    "targetSecondsBetweenVisualChanges": 0.7
+  },
+  "subject": {
+    "name": "Noctowl",
+    "category": "Owl Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png",
+    "identifier": "#164"
+  },
+  "related": [],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#080a14",
+    "surface": "#121729",
+    "primary": "#b48cff",
+    "secondary": "#f2c94c",
+    "ink": "#eef0fa"
+  },
+  "monitor": {
+    "patient": "#164",
+    "claim": "WISE OWL"
+  },
+  "audio": {
+    "music": "generated/noctowl-164-bed.wav",
+    "musicVolume": 0.09,
+    "bed": {
+      "bpm": 126,
+      "notes": [
+        110,
+        130.81,
+        146.83,
+        164.81,
+        146.83,
+        130.81,
+        98,
+        130.81
+      ]
+    },
+    "voice": {
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "voice": "marin",
+      "instructions": "Low, hushed clinician, as if not to wake it. Stress dark, sound, think and peck. Pause before the final either-or question.",
+      "speed": 1.12,
+      "output": "generated/noctowl-164-voice.wav"
+    }
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "assets": [
+      {
+        "kind": "Noctowl official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ],
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    }
+  },
+  "scenes": [
+    {
+      "id": "never-hear-it",
+      "durationSeconds": 3.8,
+      "beat": "hook",
+      "role": "hook",
+      "shot": "mystery",
+      "subjectFocus": "hidden",
+      "beatEverySeconds": 0.7,
+      "headline": "YOU WON’T HEAR IT COME",
+      "narration": "You’ll never hear it coming.",
+      "caption": "YOU WON’T HEAR IT COME",
+      "visual": "hook",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-eyes",
+      "durationSeconds": 5.7,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "macro",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "IT SEES IN THE DARK",
+      "narration": "Scan one, Gold: its eyes gather faint light to see in darkness.",
+      "caption": "GOLD: FAINT LIGHT IS ENOUGH",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "NIGHT VISION",
+          "lines": [],
+          "gauge": {
+            "left": "DARK",
+            "right": "CLEAR",
+            "to": 0.95
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-wings",
+      "durationSeconds": 5.2,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "wide",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "SILENT WINGS",
+      "narration": "Scan two, Crystal: soft feathers, no sound. Prey never notices.",
+      "caption": "CRYSTAL: ZERO NOISE",
+      "visual": "advantage",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "CRYSTAL",
+          "title": "FLIGHT NOISE",
+          "lines": [
+            {
+              "text": "WING SOUND: NONE",
+              "tone": "good"
+            },
+            {
+              "text": "DETECTED: NEVER",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-head",
+      "durationSeconds": 5.4,
+      "beat": "scan",
+      "role": "evidence",
+      "shot": "tracking",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "HEAD SPINS TO THINK",
+      "narration": "Scan three, Silver: to think harder, it rotates its head around.",
+      "caption": "SILVER: 180° BRAIN BOOST",
+      "visual": "gauntlet",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "THINKING MODE",
+          "lines": [
+            {
+              "text": "HEAD ROTATION: 180°",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "upside-down",
+      "durationSeconds": 5.9,
+      "beat": "twist",
+      "role": "twist",
+      "shot": "impact",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "UPSIDE DOWN = BACK OFF",
+      "narration": "Ultra Moon: head upside down means it’s troubled. Bother it, get pecked.",
+      "caption": "TROUBLED OWL. PECKS.",
+      "visual": "tradeoff",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "ULTRA MOON",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "HEAD UPSIDE DOWN",
+              "tone": "warn"
+            },
+            {
+              "text": "TROUBLED. WILL PECK.",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thinker-or-hunter",
+      "durationSeconds": 5.4,
+      "beat": "verdict",
+      "role": "interaction",
+      "shot": "interaction",
+      "subjectFocus": "primary",
+      "beatEverySeconds": 0.7,
+      "headline": "THINKER OR HUNTER?",
+      "narration": "They call it the emperor of dark nights. Thinker, or hunter?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "visual": "cta",
+      "vitals": {
+        "trace": "steady",
+        "readout": {
+          "stamp": "ULTRA SUN",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "EMPEROR OF DARK NIGHTS",
+              "tone": "ink"
+            }
+          ]
+        },
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "NIGHT EMPEROR"
+        },
+        "next": "LEDYBA"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Noctowl",
+      "url": "https://www.pokemon.com/us/pokedex/noctowl"
+    },
+    {
+      "label": "PokéAPI — Noctowl species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/164"
+    },
+    {
+      "label": "PokéAPI — Noctowl (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/164"
+    },
+    {
+      "label": "Bulbapedia — Noctowl",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Noctowl_(Pok%C3%A9mon)"
+    }
+  ]
+}

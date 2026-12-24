@@ -4,6 +4,7 @@
 // sources are filled in from the research so they can't be invented.
 import {z} from 'zod';
 import {archetypes} from '../archetypes.mjs';
+import {monitorSchema, vitalsSchema} from '../vitals-schema.mjs';
 import {episodeDraftSchema} from '../draft-schema.mjs';
 import {compileEpisode} from './compiler.mjs';
 import {scoreEpisode} from './engagement.mjs';
@@ -27,6 +28,8 @@ export const creativeSchema = z.object({
   engagementQuestion: z.string().min(1).max(140),
   palette: z.object({background: color, surface: color, primary: color, secondary: color, ink: color}),
   voiceInstructions: z.string().min(1).max(1000),
+  // Vital Signs only: the patient file's header, and each scene's trace and readout.
+  monitor: monitorSchema.optional(),
   scenes: z.array(z.object({
     id: z.string().regex(/^[a-z0-9-]+$/),
     beat: z.string().optional(),
@@ -37,6 +40,7 @@ export const creativeSchema = z.object({
     facts: z.array(z.string().min(1).max(45)).max(4).optional(),
     accent: color.optional(),
     artwork: z.string().optional(),
+    vitals: vitalsSchema.optional(),
   })).min(3).max(12),
 });
 
@@ -74,6 +78,44 @@ export const researchNumbers = (research) => {
 const numbersIn = (text) => (text.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((token) => Number(token.replace(/,/g, '')));
 
 /** Reject any number the research doesn't contain. */
+/** Every piece of text a scene's vitals put on screen. */
+const vitalsText = (scene) => {
+  const vitals = scene.vitals;
+  if (!vitals) return [];
+  return [vitals.readout?.title, ...(vitals.readout?.lines ?? []).map((line) => line.text), vitals.readout?.gauge?.left, vitals.readout?.gauge?.right, vitals.stamp?.small, vitals.stamp?.big, vitals.next].filter(Boolean);
+};
+
+const gameKey = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '');
+
+/**
+ * Vital Signs checks: each scan's readout stamp names a game whose Pokédex entry is in the research,
+ * and the three scans cite three different games, so every clue is traceable and none repeats.
+ */
+export const vitalsProblems = (draft, research) => {
+  if (draft.storyPattern !== 'vital-signs') return [];
+  const problems = [];
+  if (!draft.monitor) problems.push('A vital-signs episode needs monitor {patient, claim}.');
+  const games = new Set((research.pokedexEntries ?? []).map((entry) => gameKey(entry.game)));
+  for (const scene of draft.scenes) if (!scene.vitals) problems.push(`scene "${scene.id}" has no vitals; every scene of a vital-signs episode needs them.`);
+  // Scans by beat, or for an untagged draft the scenes between the hook and the twist.
+  const tagged = draft.scenes.filter((scene) => scene.beat === 'scan');
+  const scans = tagged.length ? tagged : draft.scenes.slice(1, -2);
+  if (scans.length !== 3) problems.push(`A vital-signs episode needs exactly 3 scans; this one has ${scans.length}.`);
+  for (const scene of scans) if (!scene.vitals?.readout?.stamp) problems.push(`scan "${scene.id}" has no readout stamp; each scan cites its source in vitals.readout.stamp.`);
+  const cited = [];
+  for (const scene of draft.scenes) {
+    const stamp = scene.vitals?.readout?.stamp;
+    if (!stamp) continue;
+    const key = gameKey(stamp);
+    const isGame = games.has(key);
+    const isType = /^(type|typing|stats?|base stats?)$/i.test(stamp.trim());
+    if (!isGame && !isType) problems.push(`scene "${scene.id}" readout stamp "${stamp}" isn't a game with a Pokédex entry in the research (or TYPE / STATS). Use the game's name exactly, e.g. ${[...(research.pokedexEntries ?? [])].slice(0, 3).map((entry) => `"${entry.game.toUpperCase()}"`).join(', ')}.`);
+    if (scans.includes(scene)) cited.push(key);
+  }
+  if (new Set(cited).size < cited.length) problems.push('Each scan must cite a different source: two scans share a readout stamp.');
+  return problems;
+};
+
 export const factCheck = (draft, research) => {
   const allowed = researchNumbers(research);
   const problems = [];
@@ -84,8 +126,10 @@ export const factCheck = (draft, research) => {
       [`scene "${scene.id}" narration`, scene.narration], [`scene "${scene.id}" headline`, scene.headline],
       [`scene "${scene.id}" caption`, scene.caption], [`scene "${scene.id}" eyebrow`, scene.eyebrow ?? ''],
       ...(scene.facts ?? []).map((fact) => [`scene "${scene.id}" fact`, fact]),
+      ...vitalsText(scene).map((text) => [`scene "${scene.id}" vitals`, text]),
     ]),
   ];
+  problems.push(...vitalsProblems(draft, research));
   for (const [where, text] of fields) {
     for (const number of numbersIn(text)) {
       if (!allowed.has(number)) problems.push(`${where} states the number ${number}, which is not in the research. Use only numbers from the research, or say it without a number.`);
@@ -135,6 +179,7 @@ export const assembleDraft = (creative, research, {showId = 'pokepulses'} = {}) 
     subject: {name: research.name, category: research.category, artworkUrl: research.artworkUrl, identifier: research.index},
     related,
     palette: creative.palette,
+    ...(creative.monitor ? {monitor: creative.monitor} : {}),
     // Voice and speed come from the show profile; the writer sets the delivery.
     voice: {instructions: creative.voiceInstructions},
     rights: {
@@ -177,6 +222,22 @@ const describeArchetypes = () => Object.entries(archetypes).map(([name, archetyp
 }).join('\n');
 
 /** The writer's instructions: the directing contract, the format and hard limits. */
+/** Extra output fields and rules for a Vital Signs episode (the patient file on a heart-rate monitor). */
+const VITAL_SIGNS_RULES = `
+
+# Vital Signs (storyPattern "vital-signs")
+The episode is a patient file on a heart-rate monitor. Add these fields:
+- monitor {patient: the Pokédex number like "#185", claim: what the Pokémon claims or seems to be, max 24 chars, e.g. "TREE"}.
+- vitals on every scene: {trace, readout?, stamp?, weather?, next?}.
+  - trace: "hook" on the first scene; on scans "calm", "skip" (misses a beat when a clue lands) or "jagged" (stress); "alarm" on the twist; "steady" on the verdict.
+  - readout {stamp, title, lines[], gauge?}: stamp is the source, the game's name exactly as the research's Pokédex entries name it, in capitals (e.g. "GOLD", "LEGENDS: ARCEUS"), or "TYPE" / "STATS"; title is a short monitor label ("COMPOSITION", "WEATHER RESPONSE"); lines are up to 3 readings, max 26 chars each, with tone "ink" | "good" | "warn" | "alert" | "cold"; gauge {left, right, to 0-1} for a two-way reading.
+  - stamp {small, big} on the verdict, the diagnosis (e.g. {small: "DIAGNOSIS", big: "NOT A TREE"}). weather "rain" or "winter" only when the scan is about it. next on the last scene: the next patient's name in type, or "CLASSIFIED".
+- Beats: hook, then exactly three scans, each citing a DIFFERENT game's Pokédex entry or the type, then a twist that complicates the diagnosis, then the verdict.
+- The hook states the impossible claim in at most 6 words ("This tree has a pulse.").
+- Never repeat a fact across scenes. Readout lines are what the monitor reads, not the narration word for word.
+- The verdict's headline is the either/or question; its caption says something else (e.g. "COMMENT YOUR DIAGNOSIS").
+- Only the subject's own artwork is ever drawn.`;
+
 export const buildWriterPrompt = ({research, directing, references = [], storyPattern, angle, showId = 'pokepulses'}) => {
   const shape = storyPattern || angle?.archetype;
   const artworkNames = [...artworkChoices(research).values()].map((item) => item.name).join(', ');
@@ -210,7 +271,7 @@ ${TIERS.map((tier) => `- ${tier} (${tierRules(research)[tier].join(', ')}): ${TI
 - Last scene: a genuine either/or question to the viewer (use "?" and "or"/"which").
 - Pokédex numbers only appear if numberRelevant is true, and only when the number is part of the story.
 - Palette: dark background and surface, high-contrast ink, accents that fit the Pokémon's colors.
-- voiceInstructions: tone and pacing for the narrator. Never ask it to imitate a known person or character.${styleGuideSection(showId)}`;
+- voiceInstructions: tone and pacing for the narrator. Never ask it to imitate a known person or character.${shape === 'vital-signs' ? VITAL_SIGNS_RULES : ''}${styleGuideSection(showId)}`;
 
   const referenceText = references.map((reference) => `## ${reference.subject} (${reference.archetypes.join(', ')})
 Why it works:

@@ -1,0 +1,204 @@
+{
+  "id": "bayleef-153",
+  "title": "Bayleef's Neck Smells Like a Fight",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Bayleef looks gentle, but the Pokédex cannot agree whether its spicy scent heals you or makes you want to fight.",
+  "audiencePromise": "Three scans from different games test the strangest smell in Johto.",
+  "openLoop": "Does this scent calm you down or wind you up?",
+  "payoff": "Gold and Scarlet say it makes you want to fight, Silver says it restores health, and each neck leaf hides a tree shoot.",
+  "targetEmotion": "surprise",
+  "engagementQuestion": "Healer, or troublemaker?",
+  "subject": {
+    "name": "Bayleef",
+    "category": "Leaf Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
+    "identifier": "#153"
+  },
+  "palette": {
+    "background": "#0a1208",
+    "surface": "#1a2814",
+    "primary": "#9ad94a",
+    "secondary": "#e0783a",
+    "ink": "#f1f6e6"
+  },
+  "monitor": {
+    "patient": "#153",
+    "claim": "GENTLE PLANT"
+  },
+  "voice": {
+    "instructions": "Dry clinician who keeps getting contradicted. Stress fight, health, tree and energizing. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Bayleef official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scent-picks-fights",
+      "beat": "hook",
+      "headline": "THIS SCENT PICKS FIGHTS",
+      "narration": "This scent picks fights.",
+      "caption": "THIS SCENT PICKS FIGHTS",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-fight",
+      "beat": "scan",
+      "headline": "SPICE THAT STARTS FIGHTS",
+      "narration": "Scan one, Gold: sniff its spicy neck and you want to fight.",
+      "caption": "GOLD: SNIFF IT, FIGHT IT",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "NECK AROMA",
+          "lines": [
+            {
+              "text": "SPICY SCENT",
+              "tone": "warn"
+            },
+            {
+              "text": "EFFECT: WANT TO FIGHT",
+              "tone": "alert"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-heal",
+      "beat": "scan",
+      "headline": "NO WAIT, IT HEALS",
+      "narration": "Scan two, Silver: the same spicy aroma restores health.",
+      "caption": "SILVER: IT RESTORES HEALTH",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "SAME AROMA",
+          "lines": [
+            {
+              "text": "EFFECT: RESTORES HEALTH",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-shoots",
+      "beat": "scan",
+      "headline": "TREES IN ITS NECK",
+      "narration": "Scan three, Ruby: each neck leaf hides a small tree shoot.",
+      "caption": "RUBY: A SHOOT IN EVERY LEAF",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "NECK LEAVES",
+          "lines": [
+            {
+              "text": "CURLED-UP LEAVES",
+              "tone": "ink"
+            },
+            {
+              "text": "TREE SHOOT INSIDE",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fight-is-back",
+      "beat": "twist",
+      "headline": "THE FIGHT IS BACK",
+      "narration": "Scarlet, years later: the scent still makes people want to fight.",
+      "caption": "SCARLET: STILL PICKS FIGHTS",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "SCARLET",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "STILL MAKES YOU FIGHT",
+              "tone": "alert"
+            },
+            {
+              "text": "RESULTS: CONFLICTING",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "healer-or-trouble",
+      "beat": "verdict",
+      "headline": "HEALER OR TROUBLEMAKER?",
+      "narration": "The newest file just says energizing. Healer, or troublemaker?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "ENERGIZER"
+        },
+        "readout": {
+          "stamp": "LEGENDS: Z-A",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "AROMA: ENERGIZING",
+              "tone": "ink"
+            }
+          ]
+        },
+        "next": "MEGANIUM"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Bayleef",
+      "url": "https://www.pokemon.com/us/pokedex/bayleef",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Bayleef species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/153",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Bayleef (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/153",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Bayleef",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Bayleef_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}

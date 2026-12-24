@@ -1,0 +1,200 @@
+{
+  "id": "ledian-166",
+  "title": "Ledian Runs on Starlight",
+  "storyPattern": "vital-signs",
+  "numberRelevant": false,
+  "premise": "Ledian looks like an ordinary bug, but the Pokédex says it runs on starlight and its back tracks the night sky.",
+  "audiencePromise": "Three scans from different games check a bug wired to the stars.",
+  "openLoop": "What does the night sky have to do with a bug?",
+  "payoff": "Its spots grow with the stars, starlight is its energy, and it fights with four weak punches at once.",
+  "targetEmotion": "awe",
+  "engagementQuestion": "Cosmic, or just a bug?",
+  "subject": {
+    "name": "Ledian",
+    "category": "Five Star Pokémon",
+    "artworkUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png",
+    "identifier": "#166"
+  },
+  "palette": {
+    "background": "#070912",
+    "surface": "#121626",
+    "primary": "#ff6b5e",
+    "secondary": "#9fc4ff",
+    "ink": "#eef1fb"
+  },
+  "monitor": {
+    "patient": "#166",
+    "claim": "JUST A BUG"
+  },
+  "voice": {
+    "instructions": "Dreamy clinician who gets amused at the punches. Stress stars, starlight, glowing and piddly. Pause before the final either-or question."
+  },
+  "rights": {
+    "releaseStatus": "internal-prototype",
+    "publicReleaseApproved": false,
+    "ownershipNotice": "Pokémon and Pokémon character names are trademarks of Nintendo. Pokémon artwork and related intellectual property are © Pokémon / Nintendo / Creatures / GAME FREAK. All rights belong to their respective owners.",
+    "nonAffiliationNotice": "PokePulses is an unofficial fan-made educational project and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.",
+    "artworkReview": {
+      "reviewer": "Amr Elsehemy (channel owner)",
+      "date": "2026-09-30",
+      "decision": "Own legal review: official Pokémon artwork (mirrored by PokéAPI) may be published in PokePulses episodes. No licence has been obtained from the rights holders; the channel owner accepts the risk. Every episode credits the owners and states non-affiliation."
+    },
+    "assets": [
+      {
+        "kind": "Ledian official artwork mirror",
+        "sourceUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png",
+        "owner": "The Pokémon Company / Nintendo / Creatures / GAME FREAK",
+        "licenseStatus": "permission-required",
+        "publicReleaseApproved": false,
+        "notes": "No licence. Vital Signs Gen 2 batch: not approved for release; see rights.artworkReview for the show's standing artwork decision."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "runs-on-starlight",
+      "beat": "hook",
+      "headline": "IT RUNS ON STARLIGHT",
+      "narration": "This bug runs on starlight.",
+      "caption": "IT RUNS ON STARLIGHT",
+      "vitals": {
+        "trace": "hook"
+      }
+    },
+    {
+      "id": "scan-spots",
+      "beat": "scan",
+      "headline": "ITS BACK MAPS THE SKY",
+      "narration": "Scan one, Silver: its back pattern grows with the stars overhead.",
+      "caption": "SILVER: SPOTS TRACK STARS",
+      "vitals": {
+        "trace": "calm",
+        "readout": {
+          "stamp": "SILVER",
+          "title": "BACK PATTERN",
+          "lines": [],
+          "gauge": {
+            "left": "FEW STARS",
+            "right": "MANY STARS",
+            "to": 0.85
+          }
+        }
+      }
+    },
+    {
+      "id": "scan-fuel",
+      "beat": "scan",
+      "headline": "SOLAR? NO. STELLAR.",
+      "narration": "Scan two, Ruby: it uses the light of the stars as energy.",
+      "caption": "RUBY: STAR-POWERED",
+      "vitals": {
+        "trace": "skip",
+        "readout": {
+          "stamp": "RUBY",
+          "title": "POWER SOURCE",
+          "lines": [
+            {
+              "text": "FUEL: STARLIGHT",
+              "tone": "good"
+            },
+            {
+              "text": "HABITAT: CLEAN AIR",
+              "tone": "ink"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scan-powder",
+      "beat": "scan",
+      "headline": "GLITTER IN THE DARK",
+      "narration": "Scan three, Gold: under flickering stars, it scatters glowing powder.",
+      "caption": "GOLD: GLOWING DUST",
+      "vitals": {
+        "trace": "jagged",
+        "readout": {
+          "stamp": "GOLD",
+          "title": "NIGHT FLIGHT",
+          "lines": [
+            {
+              "text": "SCATTERS GLOWING POWDER",
+              "tone": "good"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "four-weak-fists",
+      "beat": "twist",
+      "headline": "FOUR WEAK FISTS",
+      "narration": "Moon: it punches with all four arms. Each blow is piddly.",
+      "caption": "QUANTITY OVER QUALITY",
+      "vitals": {
+        "trace": "alarm",
+        "readout": {
+          "stamp": "MOON",
+          "title": "COMPLICATION",
+          "lines": [
+            {
+              "text": "PUNCHES: FOUR ARMS",
+              "tone": "alert"
+            },
+            {
+              "text": "EACH BLOW: PIDDLY",
+              "tone": "warn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cosmic-or-bug",
+      "beat": "verdict",
+      "headline": "COSMIC OR JUST A BUG?",
+      "narration": "Even the Pokédex can’t explain the star link. Cosmic, or just a bug?",
+      "caption": "COMMENT YOUR DIAGNOSIS",
+      "vitals": {
+        "trace": "steady",
+        "stamp": {
+          "small": "DIAGNOSIS",
+          "big": "STARGAZER"
+        },
+        "readout": {
+          "stamp": "ULTRA SUN",
+          "title": "FINAL NOTE",
+          "lines": [
+            {
+              "text": "STAR LINK: UNCLEAR",
+              "tone": "warn"
+            }
+          ]
+        },
+        "next": "CLASSIFIED"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Pokémon Pokédex — Ledian",
+      "url": "https://www.pokemon.com/us/pokedex/ledian",
+      "tier": "official"
+    },
+    {
+      "label": "PokéAPI — Ledian species (Pokédex text by game)",
+      "url": "https://pokeapi.co/api/v2/pokemon-species/166",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "PokéAPI — Ledian (type)",
+      "url": "https://pokeapi.co/api/v2/pokemon/166",
+      "tier": "trusted_secondary"
+    },
+    {
+      "label": "Bulbapedia — Ledian",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Ledian_(Pok%C3%A9mon)",
+      "tier": "trusted_secondary"
+    }
+  ]
+}
